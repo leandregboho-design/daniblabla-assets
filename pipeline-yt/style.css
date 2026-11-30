@@ -118,3 +118,4 @@ html, body { width:1920px; height:1080px; overflow:hidden; background:var(--grou
 .blab { font-family:"InterBold"; font-size:30px; letter-spacing:0.18em; color:var(--gold); margin-bottom:18px; }
 .cap.nar, .cap.dlg { left:160px; width:1600px; }
 .cap span { font-size:38px; background:rgba(0,0,0,0.70); }
+.person { position:absolute !important; left:1374px !important; right:auto !important; top:190px !important; width:456px !important; height:auto !important; z-index:4; border-radius:20px; box-shadow:0 18px 50px rgba(0,0,0,.55); }

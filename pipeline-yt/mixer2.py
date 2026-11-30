@@ -1,5 +1,9 @@
 import json, numpy as np, sys, os
 sys.path.insert(0,'/home/claude/remix'); from mixer import *
+ALLOWED=('/home/claude/epidemic/liberty_city.mp3','/home/claude/epidemic/right_way.mp3','Electronic/Backbeat.mp3','Electronic/Beat One.mp3','Upbeat/Advertime.mp3')
+def _check(plan):
+    for _,p in plan:
+        assert any(p.endswith(a) for a in ALLOWED), 'Musique interdite par Serge (style Tetris/pin pin pin, ex 3 am West End): '+p
 def bed(tl, plan, TOT):
     """plan: list of (chapter_cnum_or_None_for_start, path). switch at chapter scene start"""
     N=int(SR*TOT); out=np.zeros(N)
@@ -16,6 +20,7 @@ def bed(tl, plan, TOT):
         out[a:b]+=seg
     return out
 def run(tlp, plan, outp):
+    _check(plan)
     tl=json.load(open(tlp)); TOT=tl[-1]['start']+tl[-1]['dur']+1.5
     N=int(SR*TOT); voice=np.zeros(N); fx=np.zeros(N)
     def put(buf,x,t,g=1.0):
@@ -26,8 +31,8 @@ def run(tlp, plan, outp):
         put(voice, rd(s['wav']), s['vs'])
         if k>0: put(fx, wh, max(0,s['start']-0.12), 0.35)
         if s['kind'] in ('counter','chapter','verdict','map'): put(fx, imp, s['start']+0.2, 0.45)
-    return mix(voice,fx,bed(tl,plan,TOT),outp)
+    return mix(voice,fx,bed(tl,plan,TOT),outp,under=22.0,gap=15.0)
 F='/home/claude/0lhi/freepd/'
 if __name__=='__main__':
-    plan=[(None,F+'Electronic/3 am West End.mp3'),('4',F+'Epic/Think About It.mp3'),('7',F+'Upbeat/City Sunshine.mp3')]
+    plan=[(None,F+'Electronic/Backbeat.mp3'),('4',F+'Electronic/Beat One.mp3'),('7',F+'Upbeat/Advertime.mp3')]
     print(run(sys.argv[1], plan, sys.argv[2]))

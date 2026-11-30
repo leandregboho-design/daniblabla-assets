@@ -1,6 +1,6 @@
 import json, re, subprocess, os, html, math
 import numpy as np
-_J = json.load(open('/home/claude/philippe/lines.json'))
+_J = json.load(open('/home/claude/promesses/lines.json'))
 L = [tuple(x) for x in _J['L']]; IMGN = {int(k):v for k,v in _J['IMG'].items()}
 ORDER = list(range(1, len(L)+1))
 VOX = {i+1:'M' for i in range(len(L))}
@@ -13,7 +13,7 @@ import sys
 VERT = os.environ.get('VERT')=='1'
 SUB = os.environ.get('SUB')
 if SUB: ORDER = [int(x) for x in SUB.split(',')]
-P = os.environ.get('OUT','/home/claude/hf/philippe')
+P = os.environ.get('OUT','/home/claude/hf/promesses')
 ZW = 920 if VERT else 1200
 def dur(p):
     return float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',p]))
@@ -29,7 +29,7 @@ EXTRA = {'chapter':1.0,'counter':0.7,'bars':0.9,'grid':0.8,'compare':0.8,'map':0
 scenes = []; t = 0.0
 for idx in ORDER:
     s,k,txt,sp = line(idx)
-    vp = f'/home/claude/philippe/v/v{idx:02d}.wav'; d = dur(vp)
+    vp = f'/home/claude/promesses/v/v{idx:02d}.wav'; d = dur(vp)
     who = s if s in 'AY' else ('A' if VOX[idx]=='C' else 'Y')
     D = LEAD + d + TAIL + EXTRA.get(k,0)
     if idx == 1: D += 0.4
@@ -37,7 +37,7 @@ for idx in ORDER:
     t += D
 TOTAL = round(t + 1.5, 2)
 print('scenes', len(scenes), 'total', TOTAL)
-json.dump([{k:v for k,v in sc.items() if k!='env'} for sc in scenes], open(P+'/timeline.json' if SUB else '/home/claude/philippe/timeline.json','w'), ensure_ascii=False, indent=0)
+json.dump([{k:v for k,v in sc.items() if k!='env'} for sc in scenes], open(P+'/timeline.json' if SUB else '/home/claude/promesses/timeline.json','w'), ensure_ascii=False, indent=0)
 
 E = lambda x: html.escape(re.sub(r' ([\?\!])', '\u00a0\\1', str(x)))
 def fit(texts, maxw, base, k=0.64):
@@ -199,6 +199,13 @@ BGI=[]
 for n,(im,a,b) in enumerate(groups):
     body.append(f'<img id="bi{n}" class="clip bgimg" src="assets/img/{im}.jpg" data-start="{a:.3f}" data-duration="{b-a:.3f}"/>')
     BGI.append([n, round(a,3), round(b-a,3)])
+PERS=[]
+for sc in scenes:
+    p=sc['spec'].get('person')
+    if p and PERS and PERS[-1][0]==p and abs(PERS[-1][2]-sc['start'])<0.01: PERS[-1][2]=sc['start']+sc['dur']
+    elif p: PERS.append([p,sc['start'],sc['start']+sc['dur']])
+for n,(p,a,b2) in enumerate(PERS):
+    body.append(f'<img id="pp{n}" class="clip person" src="assets/img/p_{p}.png" data-start="{a:.3f}" data-duration="{b2-a:.3f}"/>')
 for i, sc in enumerate(scenes, 1):
     bg = SPEC_BG.get(sc['idx'])
     if bg:
@@ -224,8 +231,8 @@ for n,(s,num) in enumerate(chap_starts):
     e = chap_starts[n+1][0] if n+1 < len(chap_starts) else TOTAL
     chips.append(f'<div class="clip chchip" data-start="{s}" data-duration="{e-s:.3f}">{E(num)}</div>')
 
-CSS = open('/home/claude/philippe/style.css').read() + (open('/home/claude/philippe/vert.css').read() if VERT else '')
-JS = open('/home/claude/philippe/anim.js').read()
+CSS = open('/home/claude/promesses/style.css').read() + (open('/home/claude/promesses/vert.css').read() if VERT else '')
+JS = open('/home/claude/promesses/anim.js').read()
 data = dict(S=[sc['start'] for sc in scenes], D=[sc['dur'] for sc in scenes], VS=[sc['vs'] for sc in scenes], VD=[sc['vd'] for sc in scenes],
             W=[sc['who'] for sc in scenes], K=[sc['kind'] for sc in scenes], ENV=[sc['env'] for sc in scenes], TOTAL=TOTAL, VERT=VERT,
             LAY=['dlg' if sc['kind']=='dialog' else 'nar' for sc in scenes], BGI=BGI)
@@ -240,7 +247,7 @@ doc = f'''<!doctype html>
 <div id="chars" class="clip" data-start="0" data-duration="{TOTAL}"><div id="awa" class="char">{awa_svg()}</div><div id="yao" class="char">{yao_svg()}</div></div>
 {''.join(caps)}
 <div id="chip" class="clip" data-start="0" data-duration="{TOTAL}">DANI BLABLA</div>
-<div id="ep" class="clip" data-start="0" data-duration="{TOTAL}">ET SI… · PRÉSIDENTIELLE 2027</div>
+<div id="ep" class="clip" data-start="0" data-duration="{TOTAL}">PROMESSES CONTRE RÉALITÉ · 2007-2026</div>
 {''.join(chips)}
 </div>
 <script>const DATA={json.dumps(data)};
