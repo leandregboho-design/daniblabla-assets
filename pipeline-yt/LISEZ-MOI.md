@@ -5,8 +5,8 @@ Musique FreePD : git clone https://github.com/0lhi/freepd /home/claude/0lhi/free
 
 Étapes
 1. secs.py (S = sections, la première commence par « Bonjour à tous. Aujourd'hui, on regarde… ») puis python3 secs.py.
-2. Voix Anaïs ElevenLabs (voice 5OnMHwgTFgvPVwE8jP6B, eleven_v4, generations_count 1) une génération par section, téléchargée en el/sN.mp3.
-3. python3 timing.py, puis vérifier T avec silencedetect et corriger les entrées décalées, espaces insécables avant % ? et dans « ».
+2. Voix Anaïs (voice 5OnMHwgTFgvPVwE8jP6B). RÈGLE FERME depuis le 30 nov. 2026, ne JAMAIS découper la voix d'une section avec des temps estimés (timing.py et timing2.py sont abandonnés, ils coupaient les phrases au milieu, Serge l'a entendu). Une génération par groupe de scènes, avec <break time="1.6s" /> entre chaque phrase de scène, puis split_breaks.py coupe au milieu de chaque grand silence. Le script vérifie que le nombre de silences = nombre de scènes - 1, sinon il s'arrête. Chaque scène a donc sa phrase complète dans v/vNN.wav.
+3. python3 split_breaks.py, puis copier v2/vNN.wav en 48 kHz mono dans v/, silences de 3.9 s pour les cartes chapitre, et python3 build.py (LEAD 0.3, TAIL 0.68 pour laisser respirer). Espaces insécables avant % ? et dans « ».
 4. plan.py (CH = chapitres, S = scènes (section, phrase début, phrase fin, type, spec), N = nombre de sections, images dans img/ en 1920x1080), remplacer les chemins de projet, puis python3 plan.py et python3 build.py (sortie /home/claude/hf/<projet>).
 5. Planches : npx --yes hyperframes@0.9.83 snapshot . --at <temps> -o snap --no-end, lire les contact-sheet, aucun texte qui se chevauche.
 6. Rendu : chunks.sh <hfdir> <outdir>/chunks <durée> en tâche de fond (jamais nohup), concat, puis mixer2.run('timeline.json', plan, 'mix_yt.wav') et mux loudnorm I=-14.
@@ -16,5 +16,5 @@ Musique FreePD : git clone https://github.com/0lhi/freepd /home/claude/0lhi/free
 
 Mises à jour du 30 novembre 2026
 - Musique. Epidemic Sound en priorité (DownloadRecording, ouvrir assetUrl dans Chrome, le fichier arrive dans Téléchargements, puis device_stage_files). mixer2.py contient une liste ALLOWED qui bloque tout autre fichier, ajoute-y les nouveaux morceaux Epidemic. Interdit à vie, 3 am West End et tout son électronique en arpèges aigus. Mixage mix(..., under=22, gap=15), mux final loudnorm I=-16 TP=-2.
-- Voix. Si ElevenLabs n'a plus de crédits, Anaïs via Speko audio_synthesize (voice 5OnMHwgTFgvPVwE8jP6B, constraints allowedProviders tts elevenlabs:eleven_multilingual_v2). Le fichier wav arrive dans /tmp/claude-tool-results, convertir en el/sN.mp3 avec ffmpeg -nostdin. Puis timing2.py (timings toujours croissants).
+- Voix. Si ElevenLabs n'a plus de crédits, Anaïs via Speko audio_synthesize (voice 5OnMHwgTFgvPVwE8jP6B, constraints allowedProviders tts elevenlabs:eleven_multilingual_v2). Le fichier wav arrive dans /tmp/claude-tool-results, convertir en el/sN.mp3 avec ffmpeg -nostdin. Puis split_breaks.py (jamais timing2.py).
 - Photos de personnalités. Dans plan.py ajoute 'person':'nom' au spec de la scène et crée hf/<projet>/assets/img/p_nom.png (carte blanche 456 px avec nom et « Photos DR » ou crédit Commons). build.py affiche la carte à droite (left 1374px, top 190px). Vérifier sur la planche qu'elle ne couvre aucun texte. Exemple complet dans plan_exemple_promesses.py.
