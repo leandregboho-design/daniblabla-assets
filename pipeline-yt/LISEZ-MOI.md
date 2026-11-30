@@ -1,0 +1,15 @@
+# Pipeline vidéo longue YouTube Dani blabla (style « Et si… »)
+
+Copier ce dossier dans /home/claude/<projet>/ et le contenu de hf_assets dans /home/claude/hf/<projet>/ (police et gsap dans assets/).
+Musique FreePD : git clone https://github.com/0lhi/freepd /home/claude/0lhi/freepd (Backbeat, Beat One, Advertime, jamais le mix « type Tetris »).
+
+Étapes
+1. secs.py (S = sections, la première commence par « Bonjour à tous. Aujourd'hui, on regarde… ») puis python3 secs.py.
+2. Voix Anaïs ElevenLabs (voice 5OnMHwgTFgvPVwE8jP6B, eleven_v4, generations_count 1) une génération par section, téléchargée en el/sN.mp3.
+3. python3 timing.py, puis vérifier T avec silencedetect et corriger les entrées décalées, espaces insécables avant % ? et dans « ».
+4. plan.py (CH = chapitres, S = scènes (section, phrase début, phrase fin, type, spec), N = nombre de sections, images dans img/ en 1920x1080), remplacer les chemins de projet, puis python3 plan.py et python3 build.py (sortie /home/claude/hf/<projet>).
+5. Planches : npx --yes hyperframes@0.9.83 snapshot . --at <temps> -o snap --no-end, lire les contact-sheet, aucun texte qui se chevauche.
+6. Rendu : chunks.sh <hfdir> <outdir>/chunks <durée> en tâche de fond (jamais nohup), concat, puis mixer2.run('timeline.json', plan, 'mix_yt.wav') et mux loudnorm I=-14.
+7. Version < 100 Mo pour l'import (libx264 veryfast -b:v 1300k -maxrate 2200k -bufsize 4400k, aac 128k).
+8. Miniature avec thumb3.py (sans deux-points), description avec chapitres et sources (modèle exemple-description.txt).
+9. Import YouTube avec vidIQ (vidiq_video_upload url raw GitHub, vidiq_upload_image, vidiq_social_post_draft_create puis vidiq_social_post_publish, public + publishAt, catégorie 25), puis dans YouTube Studio (Chrome) cocher « Non conçue pour les enfants » et « Contenu modifié Oui », enregistrer. Retirer ensuite les fichiers du dépôt.
