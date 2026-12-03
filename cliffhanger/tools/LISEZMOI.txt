@@ -41,3 +41,12 @@ REGLES POUR ECONOMISER LES CREDITS
   a l'infini avec compose.py. Chaque decor et chaque pose vont dans lib/.
 - Viser 6 a 8 images Kling neuves par episode au maximum, le reste vient de lib/.
 - Voix ElevenLabs : une seule prise par replique, pas de reprises inutiles.
+
+7. Rendu cinema (automatique dans finish.py) : profondeur de champ selon la
+   profondeur, poussiere en suspension eclairee, camera a l'epaule tres legere,
+   lumiere qui respire, etalonnage cinema (ombres bleutees, hautes lumieres chaudes),
+   grain pellicule fin, son clarifie et volume exact -14 LUFS en 2 passes,
+   encodage 4K haute qualite (crf 18). Reglable par scene dans le json :
+   "fx": false, "dust": 0, "dof": 0.5, "shake": 0.
+   Pour les voix ElevenLabs, mettre "voices": [["replique1.mp3", 0.0, 1.0], ...]
+8. upscale_video.py  Agrandit un clip Kling 720p en vraie 4K (Real-ESRGAN image par image).
