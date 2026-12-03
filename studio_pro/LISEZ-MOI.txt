@@ -1,0 +1,45 @@
+STUDIO PRO 4K - Dani blabla et Cliffhanger Planet
+Tout tourne sur l'ordinateur, gratuitement, sans credit Kling ni vidIQ.
+
+Installation (une seule fois)
+  pip install onnxruntime opencv-contrib-python numpy onnx
+  python tools\build_models.py      (seulement si les fichiers photo_x4_*.onnx manquent)
+  ffmpeg doit etre installe.
+
+1. sp_image.py   Image en 4K realiste
+   Agrandissement IA (Real-ESRGAN photo ou dessin anime), melange naturel avec
+   l'original pour eviter la peau en plastique, etalonnage cinema, contraste local,
+   halo des lumieres, vignettage, grain de pellicule, tramage anti-bandes.
+   python tools\sp_image.py image.jpg image_4k.png --format v --look cinema
+   formats : v (Shorts 2160x3840), h (YouTube 3840x2160), carre
+   looks : naturel, cinema, nuit, chaud, froid, doc
+   --style anime pour les dessins (Cliffhanger Planet)
+   Un dossier entier : python tools\sp_image.py dossier_in dossier_out
+
+2. sp_motion.py  Image fixe qui bouge en relief (camera 2.5D) en 4K
+   python tools\sp_motion.py image_4k.png plan.mp4 5 avance --main 0.35
+   mouvements : avance, recule, gauche, droite, monte, orbite, fixe
+   --main = camera a l'epaule (0 = trepied)
+
+3. sp_clip.py    Clip video (Kling, stock) en 4K propre
+   python tools\sp_clip.py clip.mp4 clip_4k.mp4 --format v
+   --ia = agrandissement IA image par image (tres lent, a lancer la nuit)
+
+4. sp_master.py  Master final 4K pour la publication
+   python tools\sp_master.py montage.mp4 master_4k.mp4 --cible long   (video longue, -16 LUFS)
+   python tools\sp_master.py montage.mp4 master_4k.mp4 --cible short  (Short, -14 LUFS)
+
+5. sp_qc.py      Controle qualite avant publication
+   python tools\sp_qc.py master_4k.mp4 --cible long
+   Verifie definition, debit, duree, volume, crete, blancs, images noires ou figees,
+   nettete, lumieres brulees. "A CORRIGER" = on ne publie pas.
+
+6. prompts_real.py  Prompts Kling photo-realistes (personnages inventes)
+   python tools\prompts_real.py "a young woman in a navy airport uniform" --scene "empty terminal" --lumiere nuit --camera cinema
+
+Regle : jamais d'image generee qui imite une vraie personnalite. Pour elles, de
+vraies photos uniquement (dossier Photos personnalites).
+
+Ordre de travail d'une video
+  images Kling ou photos -> sp_image (4K + look) -> sp_motion (relief) ou sp_clip
+  -> montage (voix ElevenLabs, musique Epidemic) -> sp_master -> sp_qc -> publication
