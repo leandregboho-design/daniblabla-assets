@@ -26,3 +26,18 @@ Chaque nouvelle image Kling enrichit la bibliotheque, donc on paie de moins en m
 
 Modeles necessaires dans le dossier models : realesr_animevideov3_x4.onnx,
 isnet-anime.onnx, midas_small.onnx. Python avec : pip install onnxruntime opencv-python numpy
+
+6. check.py     Controle qualite avant publication (comme un studio pro).
+                python check.py video.mp4 episode.json
+                Verifie la 4K, les 30 images/s, le volume (-14 LUFS), les pics,
+                les trous de son, les images noires ou figees, les textes qui se
+                chevauchent, et fabrique une planche d'images cles a regarder.
+                Si un probleme est trouve, la video n'est PAS publiee.
+
+REGLES POUR ECONOMISER LES CREDITS
+- Kling video seulement pour 1 plan fort par episode, en 720p, 3 a 4 secondes.
+  Le relief 3D gratuit (depth3d) anime toutes les autres images.
+- Demander a Kling des decors VIDES (sans personnage) : ils se reutilisent
+  a l'infini avec compose.py. Chaque decor et chaque pose vont dans lib/.
+- Viser 6 a 8 images Kling neuves par episode au maximum, le reste vient de lib/.
+- Voix ElevenLabs : une seule prise par replique, pas de reprises inutiles.
