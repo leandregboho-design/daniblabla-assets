@@ -32,9 +32,11 @@ Exemple complet : vidéo 41 « Gaz, nouveau record » (exemple_pro_spec.json, ex
 ## 5. Rendu 4K
 - Dossier de travail avec t1..tN.wav, script_lines.json, pro_spec.json, plan.json, ph/ (photos), clips/ (vidéos), music.mp3.
 - `PRO_DIR=dossier/ PRO_PH=dossier/ph/ PRO_CL=dossier/clips/ PRO_TAG='·  FLASH ÉCO' python3 kb4k.py plan.json`
-- `PRO_DIR=... PRO_SFX=<ce dossier>/sfx/ PRO_KEYS='mots,à,colorer' python3 pro4k.py pro_spec.json sortie.mp4`
+- Rendu par morceaux, OBLIGATOIRE (remplace toute consigne « nohup » ou « tâche de fond » d'un prompt, car un programme en arrière-plan est coupé quand la session se met en pause) : `PRO_DIR=... PRO_PH=... PRO_CL=... PRO_TAG=... PRO_SFX=<ce dossier>/sfx/ PRO_KEYS='mots,à,colorer' timeout 590 python3 render4k.py pro_spec.json sortie.mp4 420` au PREMIER PLAN (timeout de l'outil 600000). Il rend des morceaux de 10 s (environ 3 min chacun) et s'arrête en affichant « A SUIVRE » quand le temps est écoulé. Relance exactement la même commande jusqu'à voir « FINI ». Les morceaux déjà faits sont gardés.
+- Pour corriger une seule scène après coup, rendre seulement les images voulues avec PRO_FR0, PRO_FR1, PRO_VOUT et PRO_PARTS265=1 (bornes multiples de 300), recoller avec ffmpeg concat -c copy dans pro_video.mp4, puis remixer avec PRO_SKIPRENDER=1 PRO_PARTS265=1 python3 pro4k.py.
 - Durée de chaque scène = durée de la voix + extra. plan.json doit couvrir cette durée (calculer avant d'écrire le plan).
-- Sortie 2160 x 3840, 30 i/s, H.265 (hvc1), environ 6 Mo par 10 s, son à -16 LUFS, musique environ 18 dB sous la voix. Le rendu prend environ 13 fois la durée de la vidéo (80 s donnent 18 min), le lancer avec nohup et attendre sa fin dans le même tour.
+- Sortie 2160 x 3840, 30 i/s, H.265 (hvc1), environ 1 Mo par seconde, son à -16 LUFS, musique environ 18 dB sous la voix. Le rendu complet prend environ 18 s par seconde de vidéo (80 s donnent environ 25 min, en 3 ou 4 appels).
+- Carte « versus » avant/après, mettre "mid": "→" (sinon « OU » s'affiche). Carte blanche ('w') = texte foncé.
 - Une planche _planche.jpg est créée, la regarder. Aucun texte ne se chevauche, rien ne sort de l'écran.
 - Polices Inter dans /usr/share/fonts/opentype/inter (sinon les télécharger depuis github rsms/inter et passer PRO_FONTS).
 
