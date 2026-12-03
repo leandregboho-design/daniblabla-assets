@@ -304,13 +304,13 @@ def el_versus(cv, e, tl, dur):
         C = layer(); cd = Dr(C)
         rr(cd, [x, yy, x + wcard, yy + 200], 34, fill=ACC[c] + (255,))
         f = F('InterDisplay-Black', 56); tw = f.getlength(txt)
-        cd.text((x + (wcard - tw) / 2, yy + 62), txt, font=f, fill=WHITE)
+        cd.text((x + (wcard - tw) / 2, yy + 62), txt, font=f, fill=INK if c in ('w', 'o') else WHITE)
         paste_a(cv, C, u)
     if tl > e['items'][1][2] - 0.1:
         f = F('InterDisplay-Black', 44); u = eo((tl - e['items'][1][2]) / 0.3)
         T = layer(); td = Dr(T)
         cx = X0 + WMAX / 2; td.ellipse([cx - 44, y + 56, cx + 44, y + 144], fill=INK + (255,), outline=WHITE, width=4)
-        td.text((cx - f.getlength('OU') / 2, y + 74), 'OU', font=f, fill=WHITE)
+        mid = e.get('mid', 'OU'); td.text((cx - f.getlength(mid) / 2, y + 74), mid, font=f, fill=WHITE)
         paste_a(cv, T, u)
 
 def el_cta(cv, e, tl, dur):
@@ -516,10 +516,13 @@ def render(spec, out):
     for i, sc in enumerate(scenes):
         if i < len(lines): sc['caps'] = captions(lines[i], sc['voice'])
     nfr = int(total * FPS)
+    fr0 = int(os.environ.get('PRO_FR0', 0)); fr1 = min(nfr, int(os.environ.get('PRO_FR1', nfr)))
+    vout = os.environ.get('PRO_VOUT', D + 'pro_video.mp4')
+    if os.environ.get('PRO_SKIPRENDER'): return starts, total
     p = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{RW}x{RH}', '-r', str(FPS),
-                          '-i', '-', '-c:v', 'libx264', '-preset', os.environ.get('PRO_PRESET', 'veryfast'), '-crf', os.environ.get('PRO_CRF', '15'), '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', D + 'pro_video.mp4'], stdin=subprocess.PIPE)
+                          '-i', '-'] + (['-c:v', 'libx265', '-preset', os.environ.get('PRO_X265', 'fast'), '-crf', os.environ.get('PRO_FCRF', '21'), '-x265-params', 'vbv-maxrate=12000:vbv-bufsize=24000:log-level=error', '-tag:v', 'hvc1'] if os.environ.get('PRO_PARTS265') else ['-c:v', 'libx264', '-preset', os.environ.get('PRO_PRESET', 'veryfast'), '-crf', os.environ.get('PRO_CRF', '15')]) + ['-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', vout], stdin=subprocess.PIPE)
     si = 0
-    for fr in range(nfr):
+    for fr in range(fr0, fr1):
         t = fr / FPS
         while si < len(scenes) - 1 and t >= starts[si + 1]: si += 1
         sc = scenes[si]; tl = t - starts[si]; dur = sc['D']
@@ -592,8 +595,8 @@ def mix(spec, starts, total, out):
     g += ';[mu][vo2]sidechaincompress=threshold=0.02:ratio=10:attack=15:release=400[mud]'
     g += f';[vo1][mud]{others}amix=inputs={2 + len([k for k in range(n) if k not in voices])}:normalize=0,alimiter=limit=0.72:level=false,apad[out]'
     cmd = ['ffmpeg', '-loglevel', 'error', '-y'] + ins + ['-i', D + 'pro_video.mp4', '-filter_complex', g, '-map', f'{n + 1}:v', '-map', '[out]',
-           '-c:v', 'libx265', '-preset', os.environ.get('PRO_X265', 'fast'), '-crf', os.environ.get('PRO_FCRF', '21'), '-x265-params', 'vbv-maxrate=12000:vbv-bufsize=24000:log-level=error',
-           '-tag:v', 'hvc1', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-movflags', '+faststart',
+           ] + (['-c:v', 'copy'] if os.environ.get('PRO_PARTS265') else ['-c:v', 'libx265', '-preset', os.environ.get('PRO_X265', 'fast'), '-crf', os.environ.get('PRO_FCRF', '21'), '-x265-params', 'vbv-maxrate=12000:vbv-bufsize=24000:log-level=error',
+           '-tag:v', 'hvc1', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709']) + ['-movflags', '+faststart',
            '-c:a', 'aac', '-b:a', '256k', '-ar', '48000', '-t', f'{total:.2f}', '-shortest', out]
     subprocess.run(cmd, check=True)
 
@@ -611,6 +614,8 @@ def planche(out, starts, total, jpg):
 if __name__ == '__main__':
     spec = json.load(open(sys.argv[1])); out = sys.argv[2]
     starts, total = render(spec, out)
+    if os.environ.get('PRO_FR1') and not os.environ.get('PRO_SKIPRENDER'):
+        print('partie', os.environ.get('PRO_VOUT')); sys.exit(0)
     mix(spec, starts, total, out)
     planche(out, starts, total, out.replace('.mp4', '_planche.jpg'))
     print('duree', round(total, 1))
