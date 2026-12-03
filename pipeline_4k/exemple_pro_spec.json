@@ -1,0 +1,419 @@
+{
+"music": "/home/claude/w54/music.mp3",
+"mvol": 0.18,
+"scenes": [
+{
+"extra": 0.4,
+"bg": "f01",
+"els": [
+{
+"k": "kicker",
+"text": "Flash éco",
+"c": "r",
+"y": 330,
+"t": 0.05
+},
+{
+"k": "head",
+"text": "Gaz, nouveau [record]",
+"y": 430,
+"size": 96,
+"t": 0.15,
+"hit": true
+}
+]
+},
+{
+"extra": 0.4,
+"bg": "f02",
+"els": [
+{
+"k": "kicker",
+"text": "Depuis le 1er décembre",
+"c": "o",
+"y": 330,
+"t": 0.05
+},
+{
+"k": "stat",
+"a": 194.9,
+"b": 206.26,
+"dec": 2,
+"suf": " €",
+"label": "le MWh, prix repère TTC",
+"y": 470,
+"t": 0.6,
+"c": "o"
+},
+{
+"k": "pills",
+"items": [
+[
+"+5,8 % en un mois",
+"r",
+3.2
+]
+],
+"y": 760
+},
+{
+"k": "source",
+"text": "CRE, AFP",
+"t": 1.0
+}
+]
+},
+{
+"extra": 0.4,
+"bg": "f03",
+"els": [
+{
+"k": "kicker",
+"text": "Septembre, octobre, novembre, décembre",
+"c": "o",
+"y": 330,
+"t": 0.05
+},
+{
+"k": "head",
+"text": "[4e hausse] d'affilée",
+"y": 430,
+"size": 92,
+"t": 0.2
+},
+{
+"k": "text",
+"text": "Le pire arrive à la fin…",
+"y": 680,
+"size": 54,
+"fg": [
+255,
+200,
+140
+],
+"font": "Inter-ExtraBold",
+"t": 2.0
+}
+]
+},
+{
+"extra": 0.4,
+"bg": "f04",
+"els": [
+{
+"k": "kicker",
+"text": "Logement chauffé au gaz",
+"c": "o",
+"y": 330,
+"t": 0.05
+},
+{
+"k": "stat",
+"a": 15.8,
+"b": 16.9,
+"dec": 1,
+"suf": " c€",
+"label": "le kWh de chauffage",
+"y": 470,
+"t": 0.5,
+"c": "r"
+},
+{
+"k": "pills",
+"items": [
+[
+"+7,2 %",
+"r",
+3.6
+]
+],
+"y": 760
+},
+{
+"k": "source",
+"text": "CRE, Selectra",
+"t": 1.0
+}
+]
+},
+{
+"extra": 0.4,
+"bg": "f05",
+"els": [
+{
+"k": "kicker",
+"text": "Facture de décembre",
+"c": "o",
+"y": 330,
+"t": 0.05
+},
+{
+"k": "stat",
+"a": 0,
+"b": 16,
+"pre": "+ ",
+"suf": " €",
+"label": "en moyenne, estimation de la CRE",
+"y": 470,
+"t": 0.5,
+"c": "r"
+},
+{
+"k": "source",
+"text": "CRE",
+"t": 1.0
+}
+]
+},
+{
+"extra": 0.4,
+"bg": "f06",
+"els": [
+{
+"k": "kicker",
+"text": "Pourquoi ?",
+"c": "o",
+"y": 330,
+"t": 0.05
+},
+{
+"k": "head",
+"text": "[2 mois] de décalage",
+"y": 430,
+"size": 90,
+"t": 0.2
+},
+{
+"k": "text",
+"text": "Le prix repère suit les marchés.\nEn octobre, ils ont flambé.",
+"y": 690,
+"size": 50,
+"fg": [
+255,
+255,
+255
+],
+"font": "Inter-ExtraBold",
+"t": 2.2
+},
+{
+"k": "source",
+"text": "CRE, Effy",
+"t": 1.0
+}
+]
+},
+{
+"extra": 0.4,
+"bg": "f07",
+"els": [
+{
+"k": "kicker",
+"text": "Qui paie ?",
+"c": "o",
+"y": 330,
+"t": 0.05
+},
+{
+"k": "row",
+"text": "Offre indexée, ça monte",
+"ok": false,
+"y": 470,
+"t": 1.2
+},
+{
+"k": "row",
+"text": "Prix fixe, ça ne bouge pas",
+"ok": true,
+"y": 610,
+"t": 3.0
+},
+{
+"k": "source",
+"text": "Selectra, CRE",
+"t": 1.0
+}
+]
+},
+{
+"extra": 0.4,
+"bg": "f08",
+"els": [
+{
+"k": "kicker",
+"text": "Foyer type, 11 370 kWh par an",
+"c": "o",
+"y": 330,
+"t": 0.05
+},
+{
+"k": "stat",
+"a": 1479,
+"b": 2282,
+"suf": " €",
+"label": "par an au prix de décembre",
+"y": 470,
+"t": 0.6,
+"c": "r"
+},
+{
+"k": "source",
+"text": "Selectra, JeChange",
+"t": 1.0
+}
+]
+},
+{
+"extra": 0.4,
+"bg": "f09",
+"els": [
+{
+"k": "kicker",
+"text": "En dix mois",
+"c": "o",
+"y": 330,
+"t": 0.05
+},
+{
+"k": "versus",
+"items": [
+[
+"1 479 €",
+"w",
+0.3
+],
+[
+"2 282 €",
+"r",
+1.3
+]
+],
+"y": 470
+},
+{
+"k": "pills",
+"items": [
+[
+"+54 %",
+"r",
+3.0
+]
+],
+"y": 740
+},
+{
+"k": "source",
+"text": "Connaissance des énergies, JeChange",
+"t": 1.0
+}
+]
+},
+{
+"extra": 0.5,
+"bg": "f10",
+"riser": true,
+"els": [
+{
+"k": "kicker",
+"text": "Le chiffre choc",
+"c": "r",
+"y": 330,
+"t": 0.05
+},
+{
+"k": "head",
+"text": "Le gaz plus cher que [l'électricité]",
+"y": 430,
+"size": 80,
+"t": 0.3,
+"hit": true
+},
+{
+"k": "crit",
+"text": "Gaz chauffage",
+"v": "16,90 c€",
+"c": "r",
+"y": 720,
+"t": 3.2
+},
+{
+"k": "crit",
+"text": "Électricité heures creuses",
+"v": "15,89 c€",
+"c": "g",
+"y": 830,
+"t": 4.6
+},
+{
+"k": "source",
+"text": "CRE, JeChange, Mediaterranée",
+"t": 1.0
+}
+]
+},
+{
+"extra": 0.4,
+"bg": "f11",
+"els": [
+{
+"k": "kicker",
+"text": "Mon avis",
+"c": "o",
+"y": 330,
+"t": 0.05
+},
+{
+"k": "head",
+"text": "Regarde ta [facture]",
+"y": 430,
+"size": 92,
+"t": 0.2
+},
+{
+"k": "text",
+"text": "Prix fixe ou indexé,\nça change tout.",
+"y": 680,
+"size": 56,
+"fg": [
+255,
+200,
+140
+],
+"font": "Inter-ExtraBold",
+"t": 2.5
+}
+]
+},
+{
+"extra": 3.0,
+"bg": "f12",
+"els": [
+{
+"k": "kicker",
+"text": "À toi",
+"c": "o",
+"y": 330,
+"t": 0.05
+},
+{
+"k": "head",
+"text": "Tu te chauffes [comment] ?",
+"y": 430,
+"size": 84,
+"t": 0.2
+},
+{
+"k": "cta",
+"text": "Abonne-toi à Dani blabla",
+"y": 640,
+"t": 1.2
+},
+{
+"k": "source",
+"text": "Sources CRE, AFP, Selectra, JeChange",
+"t": 1.0
+}
+]
+}
+]
+}

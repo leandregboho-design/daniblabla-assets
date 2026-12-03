@@ -1,0 +1,44 @@
+# Moteur 4K Dani blabla (validé le 3 décembre 2026)
+
+Consigne de Serge (Léandre) du 3 décembre 2026 : des vidéos hyper professionnelles, en 4K, avec des images et des vidéos très réalistes et une analyse très pointue. Il a tout automatisé et ne veut plus rien gérer. Claude décide et agit seul, sauf suppression, mot de passe et paiement.
+
+Exemple complet : vidéo 41 « Gaz, nouveau record » (exemple_pro_spec.json, exemple_plan.json, exemple_script_lines.json).
+
+## 1. Voix (Anaïs, énergique)
+- Connecteur ElevenLabs, outil creative_generate_speech, model_id eleven_v4, voice_id 5OnMHwgTFgvPVwE8jP6B, generations_count 1.
+- Une réplique par appel, toutes sur le même flow_id (le premier appel crée le flow). Les appels peuvent partir en parallèle.
+- Énergie avec des balises au début des phrases : [excited], [dramatically], [curious], [surprised], [warmly], [laughs]. Jamais [slowly].
+- Chiffres écrits en chiffres (le modèle les lit bien). Le texte des sous-titres (script_lines.json) est le même texte, sans balises.
+- Ensuite creative_get_generations (4 id par appel), prendre preview_url, les mettre dans urls.txt dans l'ordre, puis `python3 dl_voix.py urls.txt dossier`.
+- Coût, environ 1 crédit par caractère. Vérifier account_get_usage avant. Garder au moins 8 000 caractères de marge.
+- Si les crédits ElevenLabs manquent, Anaïs via Speko audio_synthesize (voice 5OnMHwgTFgvPVwE8jP6B, constraints allowedProviders tts elevenlabs:eleven_multilingual_v2, speed 1.12). JAMAIS la voix Soleil, ni aucune voix lente.
+
+## 2. Images et vidéos réalistes
+- Kling (connecteur kling-ai). text_to_video, model kling-video-v3_0, aspect_ratio 9:16, resolution 4k, duration 5, enable_audio false, prefer_multi_shots false. Coût 150 crédits par plan. Prompts en anglais, photoréalistes, « cinematic, 35mm, shallow depth of field », aucun texte à l'écran, aucun visage reconnaissable, jamais une vraie personnalité, jamais une scène d'actualité inventée présentée comme réelle (seulement des plans d'illustration génériques). Au plus 4 plans par vidéo et vérifier query_membership_and_credits avant (garder 300 crédits de marge).
+- Suivre avec query_tasks puis urlWithoutWatermark.
+- Photos Unsplash (search_photos, download_asset) en paramètre h=2000.
+- B-roll vidIQ (vidiq_find_broll, orientation portrait) possible, avec crédit du vidéaste dans la description.
+
+## 3. Relais de téléchargement (le bac à sable bloque Unsplash, Kling, Epidemic)
+- Image, orshot_upload_brand_image(file=URL) puis curl du lien storage.orshot.com.
+- Vidéo, orshot_upload_brand_video(file=URL), jusqu'à 60 Mo, puis curl.
+- Musique Epidemic, DownloadRecording puis orshot_upload_brand_audio(file=assetUrl) puis curl.
+
+## 4. Photos de personnalités
+1. D'abord le dossier du PC C:\Users\PC\Desktop\AI_Video_Studio\PHOTOS PERSONNALITES (lire A_LIRE_photos.txt). Mention « Photos DR ».
+2. Sinon, une photo sous licence libre de Wikimedia Commons (vérifier la licence sur la page du fichier, CC BY, CC BY-SA ou domaine public), relayée par orshot_upload_brand_image, avec à l'écran « Photo, auteur, licence ». L'ajouter aussi au dossier du PC et à A_LIRE_photos.txt.
+3. Jamais une photo de presse ou d'agence, jamais un visage de personnalité fabriqué par une IA.
+
+## 5. Rendu 4K
+- Dossier de travail avec t1..tN.wav, script_lines.json, pro_spec.json, plan.json, ph/ (photos), clips/ (vidéos), music.mp3.
+- `PRO_DIR=dossier/ PRO_PH=dossier/ph/ PRO_CL=dossier/clips/ PRO_TAG='·  FLASH ÉCO' python3 kb4k.py plan.json`
+- `PRO_DIR=... PRO_SFX=<ce dossier>/sfx/ PRO_KEYS='mots,à,colorer' python3 pro4k.py pro_spec.json sortie.mp4`
+- Durée de chaque scène = durée de la voix + extra. plan.json doit couvrir cette durée (calculer avant d'écrire le plan).
+- Sortie 2160 x 3840, 30 i/s, H.265 (hvc1), environ 6 Mo par 10 s, son à -16 LUFS, musique environ 18 dB sous la voix. Le rendu prend environ 13 fois la durée de la vidéo (80 s donnent 18 min), le lancer avec nohup et attendre sa fin dans le même tour.
+- Une planche _planche.jpg est créée, la regarder. Aucun texte ne se chevauche, rien ne sort de l'écran.
+- Polices Inter dans /usr/share/fonts/opentype/inter (sinon les télécharger depuis github rsms/inter et passer PRO_FONTS).
+
+## 6. Mise en ligne
+- Fichier de moins de 95 Mo, poussé dans ce dépôt, lien raw avec le sha (code 206), vidiq_video_upload, puis draft et publish vidIQ (TikTok, Facebook Pages, YouTube), puis git rm et push.
+- TikTok, privacyLevel PUBLIC_TO_EVERYONE, allowComment true, isAiGenerated true, musicUsageConfirmed true (accepté par Serge le 30 novembre 2026).
+- Jamais de mention d'IA dans les textes. L'étiquette IA de la plateforme reste activée.
