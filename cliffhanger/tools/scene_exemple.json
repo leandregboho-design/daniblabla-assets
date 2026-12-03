@@ -1,0 +1,4 @@
+{"bg":"lib/decors/couloir_porte1.png","out":"nouvelle_scene.png","size":[2160,3840],"light":"dark","bg_blur":2,
+ "chars":[{"src":"lib/persos/marcus_cache.png","x":0.28,"y":0.97,"h":0.5,"flip":false},
+          {"src":"lib/persos/lena_lampe.png","x":0.72,"y":0.99,"h":0.62,"flip":true}],
+ "glow":[[0.5,0.43,0.10,[180,210,255]]]}

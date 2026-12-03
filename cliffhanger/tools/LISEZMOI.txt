@@ -1,0 +1,28 @@
+PROGRAMME QUALITE GRATUIT - CLIFFHANGER PLANET
+(aucun credit Kling, tout tourne sur l'ordinateur)
+
+1. upscale.py   Agrandit une image en Full HD (1080x1920) ou en 4K (2160x3840)
+                avec Real-ESRGAN, une IA gratuite specialisee dessin anime.
+                python upscale.py image.png sortie_4k.png
+                python upscale.py image.png sortie_fhd.png --fhd
+                python upscale.py dossier_images dossier_sortie   (tout un dossier)
+
+2. cutout.py    Detoure un personnage (fond transparent).
+                python cutout.py image.png personnage.png
+
+3. compose.py   Fabrique une NOUVELLE scene 4K sans payer : un decor deja genere
+                + des personnages detoures + un eclairage (night, alarm,
+                flashlight, dawn, dark). Voir l'exemple scene_exemple.json.
+                python compose.py scene_exemple.json
+
+4. depth3d.py   Donne du relief 3D a une image fixe (mouvement de camera).
+
+5. finish.py    Monte l'episode complet en 4K natif : voix, musique, bruitages,
+                sous-titres, badge DAY, relief 3D, nettete.
+                python finish.py episode.json
+
+Bibliotheque reutilisable : lib\decors (decors vides) et lib\persos (poses detourees).
+Chaque nouvelle image Kling enrichit la bibliotheque, donc on paie de moins en moins.
+
+Modeles necessaires dans le dossier models : realesr_animevideov3_x4.onnx,
+isnet-anime.onnx, midas_small.onnx. Python avec : pip install onnxruntime opencv-python numpy

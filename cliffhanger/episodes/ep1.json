@@ -1,0 +1,121 @@
+{
+ "day": 1,
+ "end_text": "DAY 2 TOMORROW.\\NFOLLOW!",
+ "end_card_at": 49.5,
+ "scenes": [
+  {
+   "type": "video",
+   "src": "/home/claude/cp/ep1/src/c01.mp4",
+   "dur": 5.49
+  },
+  {
+   "type": "video",
+   "src": "/home/claude/cp/ep1/src/c02.mp4",
+   "dur": 3.79
+  },
+  {
+   "type": "video",
+   "src": "/home/claude/cp/ep1/src/c03.mp4",
+   "dur": 6.27
+  },
+  {
+   "type": "video",
+   "src": "/home/claude/cp/ep1/src/c04.mp4",
+   "dur": 4.52
+  },
+  {
+   "type": "video",
+   "src": "/home/claude/cp/ep1/src/c05.mp4",
+   "dur": 5.72
+  },
+  {
+   "type": "video",
+   "src": "/home/claude/cp/ep1/src/c06.mp4",
+   "dur": 4.75
+  },
+  {
+   "type": "video",
+   "src": "/home/claude/cp/ep1/src/c07.mp4",
+   "dur": 5.15
+  },
+  {
+   "type": "video",
+   "src": "/home/claude/cp/ep1/src/c08.mp4",
+   "dur": 3.79
+  },
+  {
+   "type": "video",
+   "src": "/home/claude/cp/ep1/src/c09.mp4",
+   "dur": 12.0
+  }
+ ],
+ "voice": "/mnt/user-data/uploads/Downloads/cp_ep1_voice_brian.mp3",
+ "music": "/mnt/user-data/uploads/Downloads/ES_Trace - Lennon Hutton.mp3",
+ "music_vol": 0.4,
+ "sfx": [
+  [
+   "/mnt/user-data/uploads/Downloads/ES_Scifi, Machine, Power Down 01 - Epidemic Sound.mp3",
+   35.7,
+   0.8
+  ],
+  [
+   "/mnt/user-data/uploads/Downloads/ES_Footsteps, Human, One Guy Walking By, Linolleum, Cafeteria, Big, Empty - Epidemic Sound.mp3",
+   39.6,
+   0.6
+  ]
+ ],
+ "lines": [
+  [
+   "Day one. Marcus fell asleep at Gate 23, waiting for a delayed flight.",
+   0,
+   5.485714
+  ],
+  [
+   "When he woke up... the airport was completely empty.",
+   5.485714,
+   3.787755
+  ],
+  [
+   "No passengers. No staff. Every single flight said the same thing. Cancelled.",
+   9.273469,
+   6.269388
+  ],
+  [
+   "His phone had no signal. And the doors to the runway were chained shut.",
+   15.542857,
+   4.519184
+  ],
+  [
+   "Outside, hundreds of planes sat frozen on the tarmac. Not one person in sight.",
+   20.062041,
+   5.720816
+  ],
+  [
+   "In the food court, he counted what was left. Maybe one week of food.",
+   25.782857,
+   4.754286
+  ],
+  [
+   "So he grabbed a notebook, and wrote his first rule. Never go out after dark.",
+   30.537143,
+   5.146122
+  ],
+  [
+   "That night, the lights went out. One row at a time.",
+   35.683265,
+   3.787755
+  ],
+  [
+   "Then he heard it. Footsteps. Coming from baggage claim.",
+   39.47102,
+   4.284082
+  ],
+  [
+   "[whispers] He wasn't alone. And whoever it was... was walking straight toward him.",
+   43.755102,
+   5.720816
+  ]
+ ],
+ "out": "/home/claude/cp/ep1/CP_EP01_Day1_4K.mp4",
+ "crf": 21
+}

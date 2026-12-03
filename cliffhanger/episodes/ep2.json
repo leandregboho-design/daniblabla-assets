@@ -1,0 +1,180 @@
+{
+ "day": 2,
+ "end_text": "DAY 3 TOMORROW.\\NFOLLOW!",
+ "end_card_at": 65.6,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "/home/claude/cp/ep2/src/i01.png",
+   "dur": 4.440816,
+   "motion": "push"
+  },
+  {
+   "type": "image",
+   "src": "/home/claude/cp/ep2/src/i02.png",
+   "dur": 5.642449,
+   "motion": "push"
+  },
+  {
+   "type": "image",
+   "src": "/home/claude/cp/ep2/src/i03.png",
+   "dur": 2.115918,
+   "motion": "orbit"
+  },
+  {
+   "type": "image",
+   "src": "/home/claude/cp/ep2/src/i04.png",
+   "dur": 5.799184,
+   "motion": "orbit"
+  },
+  {
+   "type": "image",
+   "src": "/home/claude/cp/ep2/src/i05.png",
+   "dur": 3.552653,
+   "motion": "push"
+  },
+  {
+   "type": "image",
+   "src": "/home/claude/cp/ep2/src/i06.png",
+   "dur": 5.146122,
+   "motion": "orbit"
+  },
+  {
+   "type": "image",
+   "src": "/home/claude/cp/ep2/src/i07.png",
+   "dur": 5.720816,
+   "motion": "push"
+  },
+  {
+   "type": "image",
+   "src": "/home/claude/cp/ep2/src/i08.png",
+   "dur": 4.205714,
+   "motion": "push"
+  },
+  {
+   "type": "image",
+   "src": "/home/claude/cp/ep2/src/i09.png",
+   "dur": 4.362449,
+   "motion": "orbit"
+  },
+  {
+   "type": "image",
+   "src": "/home/claude/cp/ep2/src/i10.png",
+   "dur": 6.426122,
+   "motion": "rise"
+  },
+  {
+   "type": "video",
+   "src": "/home/claude/cp/ep2/src/c11.mp4",
+   "dur": 5.642449
+  },
+  {
+   "type": "image",
+   "src": "/home/claude/cp/ep2/src/i12.png",
+   "dur": 4.675918,
+   "motion": "push"
+  },
+  {
+   "type": "image",
+   "src": "/home/claude/cp/ep2/src/i13.png",
+   "dur": 2.76898,
+   "motion": "push"
+  },
+  {
+   "type": "image",
+   "src": "/home/claude/cp/ep2/src/i14.png",
+   "dur": 7.589388,
+   "motion": "push"
+  }
+ ],
+ "voice": "/mnt/user-data/uploads/Downloads/cp_ep2_voice_brian.mp3",
+ "music": "/mnt/user-data/uploads/Downloads/ES_Trace - Lennon Hutton.mp3",
+ "music_start": 40,
+ "music_vol": 0.4,
+ "sfx": [
+  [
+   "/mnt/user-data/uploads/Downloads/ES_Footsteps, Human, One Guy Walking By, Linolleum, Cafeteria, Big, Empty - Epidemic Sound.mp3",
+   0.2,
+   0.5
+  ],
+  [
+   "/mnt/user-data/uploads/Downloads/ES_Scifi, Machine, Power Down 01 - Epidemic Sound.mp3",
+   57.7,
+   0.7
+  ]
+ ],
+ "lines": [
+  [
+   "Day two. The footsteps stopped. Right behind the pillar.",
+   0,
+   4.440816
+  ],
+  [
+   "Marcus held his breath. His heart was pounding so loud, he was sure they could hear it.",
+   4.440816,
+   5.642449
+  ],
+  [
+   "Then a flashlight hit his face.",
+   10.083265,
+   2.115918
+  ],
+  [
+   "It was a girl. Maybe twenty. Airport uniform. Her name tag said Lena.",
+   12.199184,
+   5.799184
+  ],
+  [
+   "[whispers] You're not supposed to be here. Nobody is.",
+   17.998367,
+   3.552653
+  ],
+  [
+   "She told him the airport was evacuated three days ago. No one ever said why.",
+   21.55102,
+   5.146122
+  ],
+  [
+   "She stayed behind, because her little brother went to Terminal C... and never came back.",
+   26.697143,
+   5.720816
+  ],
+  [
+   "And Terminal C was the only part of the airport that still had power.",
+   32.417959,
+   4.205714
+  ],
+  [
+   "At dawn, they crossed the empty duty free, step by step.",
+   36.623673,
+   4.362449
+  ],
+  [
+   "Everything was still there. Watches. Perfume. Even the cash registers were wide open.",
+   40.986122,
+   6.426122
+  ],
+  [
+   "Then Marcus noticed something. Every security camera... was turning to follow them.",
+   47.412245,
+   5.642449
+  ],
+  [
+   "Lena froze. Those cameras were off. I turned them off myself.",
+   53.054694,
+   4.675918
+  ],
+  [
+   "Suddenly, the speakers crackled to life.",
+   57.730612,
+   2.76898
+  ],
+  [
+   "[whispers] Passenger Marcus Hale... please come to Gate One. We've been expecting you.",
+   60.499592,
+   4.989388
+  ]
+ ],
+ "out": "/home/claude/cp/ep2/CP_EP02_Day2_4K.mp4",
+ "crf": 21
+}
