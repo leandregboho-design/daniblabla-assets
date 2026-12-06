@@ -21,6 +21,12 @@ STYLE DE VOIX CHOISI PAR LÉANDRE (6 décembre 2026, 20 h 47, il a écouté et p
 [natural human delivery, his own natural Ivorian accent, professional, warm and respectful, smooth and fluid flow, varied intonation, no audible breathing, no long pauses, not reading a script]
 Ton de conversation naturel, tutoiement, phrases courtes, comme « Bonjour à tous. Aujourd'hui, on regarde un sujet dont tout le monde parle en ce moment. Reste avec moi, je t'explique tout, simplement. » Prise de référence, flow ElevenLabs vWRT28pK5OStfuPeTKNX, node Cj98oNgO0XRxRWG5tYtL.
 
+## 0 quater. EFFET WOW, consigne de Léandre du 6 décembre 2026 à 20 h 55
+- HyperFrames by HeyGen (connecteur, outil compose) pour les scènes de chiffres, graphiques, cartes et comparaisons. Prompt en anglais avec texte à l'écran en français, format 9:16, 6 à 12 s, « NO voiceover, NO narration, NO music » (la voix ZEZE IVOIRE et la musique Epidemic sont posées ensuite par notre mixage), couleurs Dani blabla (#FFD400, #111111, #DC2626, blanc), pastille « DANI BLABLA · <série> » en haut à gauche, rien en bas à droite (boutons TikTok). Style blockframe pour l'énergie, signal pour la politique et l'économie sérieuse. Seulement des chiffres vérifiés sur deux sources, source écrite en petit. Une à trois scènes HyperFrames par vidéo, insérées comme plans dans le moteur 4K (agrandies en 2160x3840). Suivre avec get_project_status, récupérer le MP4, le relayer par Orshot si le téléchargement direct est bloqué.
+- CapCut (installé sur le PC de Léandre, autorisé par lui). Pour la vidéo la plus forte du jour seulement, une passe de finition dans CapCut par le contrôle de l'ordinateur (transitions, effets, styles de texte) si l'ordinateur répond, puis export 4K. Le moteur Python reste la base, CapCut ajoute le style.
+- Rythme wow, un changement visuel toutes les 2 à 3 s, accroche choc dans la première seconde, zooms, whoosh et impacts Epidemic sur les mots clés, mots clés colorés.
+- Photos de personnalités, section 4 (dossier PHOTOS PERSONNALITES du PC, sinon Wikimedia Commons sous licence libre relayé par Orshot, auteur et licence à l'écran). Getty Images existe comme connecteur mais chaque photo se paie, donc pas sans l'accord de Léandre.
+
 ## 1. Voix (Anaïs, énergique)
 - Connecteur ElevenLabs, outil creative_generate_speech, model_id eleven_v4, voice_id 5OnMHwgTFgvPVwE8jP6B, generations_count 1.
 - Une réplique par appel, toutes sur le même flow_id (le premier appel crée le flow). Les appels peuvent partir en parallèle.
