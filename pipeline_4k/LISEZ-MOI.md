@@ -26,6 +26,9 @@ PRONONCIATION (consigne de Léandre, 6 décembre 2026). Chaque mot se prononce c
 - Rythme wow, un changement visuel toutes les 2 à 3 s, accroche choc dans la première seconde, zooms, whoosh et impacts Epidemic sur les mots clés, mots clés colorés.
 - Photos de personnalités, section 4 (dossier PHOTOS PERSONNALITES du PC, sinon Wikimedia Commons sous licence libre relayé par Orshot, auteur et licence à l'écran). Getty Images existe comme connecteur mais chaque photo se paie, donc pas sans l'accord de Léandre.
 
+## 0 quater. RECHERCHE VISUELLE (6 décembre 2026, 21 h 23)
+Avant tout montage, appliquer pipeline_4k/PROGRAMME_RECHERCHE_VISUELLE.md. Chaque image doit montrer exactement ce que dit la phrase (vraie personnalité, vrai lieu, vrai événement), avec un tableau de recherche (temps, phrase, média, source, lien, licence) gardé dans le dossier de la vidéo.
+
 ## 1. Voix (Anaïs, énergique)
 - Connecteur ElevenLabs, outil creative_generate_speech, model_id eleven_v4, voice_id 5OnMHwgTFgvPVwE8jP6B, generations_count 1.
 - Une réplique par appel, toutes sur le même flow_id (le premier appel crée le flow). Les appels peuvent partir en parallèle.
