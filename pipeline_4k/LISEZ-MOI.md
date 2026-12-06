@@ -8,6 +8,13 @@ Exemple complet : vidéo 41 « Gaz, nouveau record » (exemple_pro_spec.json, ex
 Avant toute dépense de crédits, lis `registre/BUDGET.md` et `registre/journal_credits.csv` de ce dépôt. Les quotas qui y sont écrits remplacent les quotas des prompts (par exemple « 2 vidéos avec plans Kling par jour » ou « 2 plans par Short » ne valent plus). En résumé, Kling 4K pour Dani blabla, un seul plan tous les 5 jours toutes tâches confondues. ElevenLabs, 1 500 caractères par jour pour Dani blabla. vidIQ, aucune génération (vidéo, miniature, voix, musique, clipping, compose). Après chaque dépense, ajoute une ligne au journal, commit et push.
 Une seule vidéo 4K par passage, pour ne pas épuiser le quota Claude (7 tâches ont échoué le 5 et le 6 décembre).
 
+## 0 bis. SON, consigne de Léandre du 6 décembre 2026
+- La voix passe TOUJOURS devant la musique. Musique environ 18 dB sous la voix pendant la parole (ducking), 12 dB entre les phrases, jamais plus forte que la voix. Volume final -16 LUFS, crêtes -2 dBTP.
+- Contrôle obligatoire avant publication. Mesurer la piste musique seule (ebur128) et la voix seule. Écart d'au moins 15 LU, sinon baisser la musique et remixer.
+- Musique Epidemic Sound (abonnement gardé), des titres qui enchantent, entraînants, populaires sur Epidemic (tendance, artistes mis en avant), jamais triste, jamais un son type Tetris.
+- Sons d'artistes connus. Ils ne sont jamais intégrés dans un fichier que nous fabriquons (réclamations YouTube et Facebook, perte de monétisation), même s'ils viennent de la bibliothèque CapCut. Exception, sur TikTok seulement, un son de la bibliothèque commerciale TikTok peut être ajouté sur l'application au moment de publier.
+- CapCut est installé sur l'ordinateur de Léandre et il en autorise l'usage. Le montage 4K reste fait par le moteur Python (plus fiable et automatique). CapCut sert en option pour un effet ou une finition impossible en Python.
+
 ## 1. Voix (Anaïs, énergique)
 - Connecteur ElevenLabs, outil creative_generate_speech, model_id eleven_v4, voice_id 5OnMHwgTFgvPVwE8jP6B, generations_count 1.
 - Une réplique par appel, toutes sur le même flow_id (le premier appel crée le flow). Les appels peuvent partir en parallèle.
@@ -15,7 +22,7 @@ Une seule vidéo 4K par passage, pour ne pas épuiser le quota Claude (7 tâches
 - Chiffres écrits en chiffres (le modèle les lit bien). Le texte des sous-titres (script_lines.json) est le même texte, sans balises.
 - Ensuite creative_get_generations (4 id par appel), prendre preview_url, les mettre dans urls.txt dans l'ordre, puis `python3 dl_voix.py urls.txt dossier`.
 - Coût, environ 1 crédit par caractère. Vérifier account_get_usage avant. Garder au moins 8 000 caractères de marge.
-- Si les crédits ElevenLabs manquent, Anaïs via Speko audio_synthesize (voice 5OnMHwgTFgvPVwE8jP6B, constraints allowedProviders tts elevenlabs:eleven_multilingual_v2, speed 1.12). JAMAIS la voix Soleil, ni aucune voix lente.
+- Speko est INTERDIT depuis le 6 décembre 2026 (consigne de Léandre, ne jamais l'utiliser ni le recharger). Si le quota ElevenLabs du registre est atteint, pas de vidéo avec voix ce jour-là (publier plutôt un visuel ou reporter). Quand la voix clonée de Léandre existera, son voice_id sera ajouté ici. JAMAIS la voix Soleil, ni aucune voix lente.
 
 ## 2. Images et vidéos réalistes
 - Kling (connecteur kling-ai). text_to_video, model kling-video-v3_0, aspect_ratio 9:16, resolution 4k, duration 5, enable_audio false, prefer_multi_shots false. Coût 150 crédits par plan. Prompts en anglais, photoréalistes, « cinematic, 35mm, shallow depth of field », aucun texte à l'écran, aucun visage reconnaissable, jamais une vraie personnalité, jamais une scène d'actualité inventée présentée comme réelle (seulement des plans d'illustration génériques). Au plus le quota du registre (section 0) et vérifier query_membership_and_credits avant (garder 300 crédits de marge).

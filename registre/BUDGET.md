@@ -22,7 +22,7 @@ Kling (1 706 crédits le 6 déc., renouvellement le 3 janv.). Seuil d'arrêt, 34
 ElevenLabs (47 266 caractères le 6 déc., remise à zéro le 23 déc.). Seuil d'arrêt, 9 500 caractères (réserve 20 %).
 - Cliffhanger Planet, 700 caractères par jour au maximum.
 - Dani blabla, 1 500 caractères par jour au maximum toutes tâches confondues (environ une vidéo de 80 s). Priorité à la vidéo la plus forte du jour.
-- Une seule prise par réplique. Au-delà du quota, Anaïs via Speko comme indiqué dans pipeline_4k/LISEZ-MOI.md, ou pas de vidéo voix ce jour-là.
+- Une seule prise par réplique. Au-delà du quota, pas de vidéo voix ce jour-là. Speko est interdit depuis le 6 décembre 2026.
 - Après le 23 déc., relire account_get_usage et refaire le calcul (crédits restants x 0,8 / jours jusqu'au reset).
 
 vidIQ (812 crédits le 6 déc., renouvellement le 30 déc.).
