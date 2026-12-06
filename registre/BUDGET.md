@@ -6,7 +6,7 @@ Règle de Léandre, les crédits doivent tenir au moins 30 jours, avec 20 % de r
 ## Abonnements
 | Outil | Formule | Prix | Renouvellement | Rôle |
 |---|---|---|---|---|
-| ElevenLabs | Creator | 22 $ par mois | le 23 du mois | Voix (Anaïs pour Dani blabla, casting anglais pour Cliffhanger) |
+| ElevenLabs | Creator | 22 $ par mois | le 23 du mois | Voix (ZEZE IVOIRE (voix clonée de Léandre) pour Dani blabla, casting anglais pour Cliffhanger) |
 | Kling | Pro (SVIP) | 32,56 $ par mois | le 3 du mois | Plans réalistes, images Cliffhanger |
 | vidIQ | Boost (2 000 crédits par mois) | 199 $ par an ou 39 $ par mois | le 30 du mois | Recherche, publication TikTok, Facebook, YouTube |
 | Epidemic Sound | Creator | essai jusqu'au 22 déc., puis 17,99 € par mois | le 22 du mois | Musique et bruitages |

@@ -4,7 +4,7 @@ Utilisé quand le moteur du PC (Desktop\AI_Video_Studio\studio_libre\theme_analy
 Modèle visuel : vidéo 37 Danemark (fichier danemark.mp4 dans l'historique git de ce dépôt).
 
 ## Chaîne de production (validée par Serge le 30 nov. 2026)
-1. Voix : Anaïs (ElevenLabs 5OnMHwgTFgvPVwE8jP6B, eleven_v4) en priorité. Si plus de crédits ElevenLabs,
+1. Voix : ZEZE IVOIRE (voix clonée de Léandre) (ElevenLabs P0XeoB533vdg6AS4NxfN, eleven_v4) en priorité. Si plus de crédits ElevenLabs,
    Manon via Speko (Cartesia 2f8e82c4-cb94-4e6d-8b6a-29bf58ceb60a, sonic-3.5, fr-FR), une seule génération,
    répliques séparées par <break time="1.5s"/>. Le wav arrive dans tool-results (ext.py sinon).
 2. Photos : Unsplash search_photos -> download_asset -> orshot_upload_brand_image -> curl storage.orshot.com

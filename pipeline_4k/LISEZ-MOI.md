@@ -16,7 +16,7 @@ Une seule vidéo 4K par passage, pour ne pas épuiser le quota Claude (7 tâches
 - CapCut est installé sur l'ordinateur de Léandre et il en autorise l'usage. Le montage 4K reste fait par le moteur Python (plus fiable et automatique). CapCut sert en option pour un effet ou une finition impossible en Python.
 
 ## 0 ter. VOIX, consigne de Léandre du 6 décembre 2026 à 20 h 35 (remplace Anaïs partout, y compris dans les prompts des tâches)
-Toutes les vidéos Dani blabla (TikTok, Facebook, Shorts et vidéos longues YouTube) sont faites avec SA voix clonée, « ZEZE IVOIRE », voice_id P0XeoB533vdg6AS4NxfN, model eleven_v4, generations_count 1, mêmes balises d'énergie ([excited], [curious], [surprised]...). Partout où un prompt ou ce guide dit Anaïs ou 5OnMHwgTFgvPVwE8jP6B, utiliser P0XeoB533vdg6AS4NxfN. Même coût, environ 1 crédit par caractère, mêmes quotas du registre. Cliffhanger Planet (en anglais) garde son casting anglais.
+Toutes les vidéos Dani blabla (TikTok, Facebook, Shorts et vidéos longues YouTube) sont faites avec SA voix clonée, « ZEZE IVOIRE », voice_id P0XeoB533vdg6AS4NxfN, model eleven_v4, generations_count 1, ton NATUREL et HUMAIN, comme l'exemple validé par Léandre le 6 décembre à 20 h 45 (registre/voix_reference_leandre.mp3), balises légères ([natural], [warm], [curious], [surprised] avec parcimonie), pas de ton surjoué. Partout où un prompt ou ce guide dit Anaïs ou 5OnMHwgTFgvPVwE8jP6B, utiliser P0XeoB533vdg6AS4NxfN. Même coût, environ 1 crédit par caractère, mêmes quotas du registre. Cliffhanger Planet (en anglais) garde son casting anglais.
 
 ## 1. Voix (Anaïs, énergique)
 - Connecteur ElevenLabs, outil creative_generate_speech, model_id eleven_v4, voice_id 5OnMHwgTFgvPVwE8jP6B, generations_count 1.
