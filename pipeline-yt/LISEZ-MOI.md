@@ -31,3 +31,5 @@ Toute vidéo (Dani blabla et Cliffhanger Planet) passe par studio_pro avant publ
 - Images de fond, banques gratuites en plus d'Unsplash, Pexels et Pixabay (licences commerciales gratuites), récupérées par téléchargement Chrome comme Unsplash.
 - LinkedIn, on ne touche à rien. On peut seulement préparer des vidéos, photos et textes pour LinkedIn.
 - Rien n'est publié sans l'accord explicite de Serge. Registre des abonnements tenu à jour à chaque session.
+
+- Consigne de voix validée par Serge le 6 déc. 2026 (voix clonée ZEZE IVOIRE, eleven_v4), à mettre au début de chaque groupe : [natural human delivery, his own natural Ivorian accent, professional, warm and respectful, smooth and fluid flow, varied intonation, no audible breathing, no long pauses, not reading a script]. Textes écrits comme on parle, tutoiement, sans expressions ivoiriennes forcées.
