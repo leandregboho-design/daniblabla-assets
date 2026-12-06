@@ -1,3 +1,5 @@
+BUDGET (6 décembre 2026, passe avant le prompt de la tâche). Lire registre/BUDGET.md à la racine du dépôt avant toute dépense. Cliffhanger, Kling 25 crédits par jour au maximum (images à 4 crédits, bibliothèque lib/ pour le reste, pas de plan animé sauf exception), ElevenLabs 700 caractères par jour au maximum. Noter chaque dépense dans registre/journal_credits.csv puis commit et push.
+
 PROGRAMME QUALITE GRATUIT - CLIFFHANGER PLANET
 (aucun credit Kling, tout tourne sur l'ordinateur)
 

@@ -4,6 +4,10 @@ Consigne de Serge (Léandre) du 3 décembre 2026 : des vidéos hyper professionn
 
 Exemple complet : vidéo 41 « Gaz, nouveau record » (exemple_pro_spec.json, exemple_plan.json, exemple_script_lines.json).
 
+## 0. BUDGET, À LIRE EN PREMIER (6 décembre 2026, validé par Léandre, passe avant tout prompt de tâche)
+Avant toute dépense de crédits, lis `registre/BUDGET.md` et `registre/journal_credits.csv` de ce dépôt. Les quotas qui y sont écrits remplacent les quotas des prompts (par exemple « 2 vidéos avec plans Kling par jour » ou « 2 plans par Short » ne valent plus). En résumé, Kling 4K pour Dani blabla, un seul plan tous les 5 jours toutes tâches confondues. ElevenLabs, 1 500 caractères par jour pour Dani blabla. vidIQ, aucune génération (vidéo, miniature, voix, musique, clipping, compose). Après chaque dépense, ajoute une ligne au journal, commit et push.
+Une seule vidéo 4K par passage, pour ne pas épuiser le quota Claude (7 tâches ont échoué le 5 et le 6 décembre).
+
 ## 1. Voix (Anaïs, énergique)
 - Connecteur ElevenLabs, outil creative_generate_speech, model_id eleven_v4, voice_id 5OnMHwgTFgvPVwE8jP6B, generations_count 1.
 - Une réplique par appel, toutes sur le même flow_id (le premier appel crée le flow). Les appels peuvent partir en parallèle.
@@ -14,7 +18,7 @@ Exemple complet : vidéo 41 « Gaz, nouveau record » (exemple_pro_spec.json, ex
 - Si les crédits ElevenLabs manquent, Anaïs via Speko audio_synthesize (voice 5OnMHwgTFgvPVwE8jP6B, constraints allowedProviders tts elevenlabs:eleven_multilingual_v2, speed 1.12). JAMAIS la voix Soleil, ni aucune voix lente.
 
 ## 2. Images et vidéos réalistes
-- Kling (connecteur kling-ai). text_to_video, model kling-video-v3_0, aspect_ratio 9:16, resolution 4k, duration 5, enable_audio false, prefer_multi_shots false. Coût 150 crédits par plan. Prompts en anglais, photoréalistes, « cinematic, 35mm, shallow depth of field », aucun texte à l'écran, aucun visage reconnaissable, jamais une vraie personnalité, jamais une scène d'actualité inventée présentée comme réelle (seulement des plans d'illustration génériques). Au plus 4 plans par vidéo et vérifier query_membership_and_credits avant (garder 300 crédits de marge).
+- Kling (connecteur kling-ai). text_to_video, model kling-video-v3_0, aspect_ratio 9:16, resolution 4k, duration 5, enable_audio false, prefer_multi_shots false. Coût 150 crédits par plan. Prompts en anglais, photoréalistes, « cinematic, 35mm, shallow depth of field », aucun texte à l'écran, aucun visage reconnaissable, jamais une vraie personnalité, jamais une scène d'actualité inventée présentée comme réelle (seulement des plans d'illustration génériques). Au plus le quota du registre (section 0) et vérifier query_membership_and_credits avant (garder 300 crédits de marge).
 - Suivre avec query_tasks puis urlWithoutWatermark.
 - Photos Unsplash (search_photos, download_asset) en paramètre h=2000.
 - B-roll vidIQ (vidiq_find_broll, orientation portrait) possible, avec crédit du vidéaste dans la description.
