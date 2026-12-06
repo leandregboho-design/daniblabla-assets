@@ -23,7 +23,7 @@ Le fichier `models/midas_small.onnx` se copie depuis cliffhanger/models (cp ../c
 
 ## Fabriquer une vidéo
 1. Écrire `spec.json` (exemple dans `exemple_spec.json`). Il faut une scène par réplique, avec `audio`, `bg` (photo ou vidéo), `say` (texte dit, qui sert aux sous-titres), puis au choix `kicker`, `big`, `count`, `sub`, `cards`, `verdict`, `source`, `credit`, `photo` et `person`.
-2. Voix. Faire une réplique par appel `creative_generate_speech` (ZEZE IVOIRE (voix clonée de Léandre) P0XeoB533vdg6AS4NxfN, eleven_v4, generations_count 1, texte commençant par [energetic] ou [excited]), toutes sur un même flow_id. Récupérer ensuite le `preview_url` avec `creative_get_generations`. Le lien elevenlabsusercontent.com se télécharge directement avec curl. Couper les silences de début et de fin.
+2. Voix. Faire une réplique par appel `creative_generate_speech` (Anaïs 5OnMHwgTFgvPVwE8jP6B, eleven_v4, generations_count 1, texte commençant par [energetic] ou [excited]), toutes sur un même flow_id. Récupérer ensuite le `preview_url` avec `creative_get_generations`. Le lien elevenlabsusercontent.com se télécharge directement avec curl. Couper les silences de début et de fin.
 3. Photos. Faire `search_photos`, puis `download_asset`, puis `orshot_upload_brand_image` (file = l'URL), puis un curl du lien storage.orshot.com.
 4. Musique. Faire `DownloadRecording`, puis `orshot_upload_brand_audio` (file = assetUrl), puis un curl du lien storage.orshot.com.
 5. Lancer `python3 pro4k.py spec.json --apercu` pour obtenir une image par scène, et la regarder.
