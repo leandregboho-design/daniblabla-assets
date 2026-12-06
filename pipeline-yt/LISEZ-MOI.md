@@ -18,7 +18,7 @@ Musique FreePD : git clone https://github.com/0lhi/freepd /home/claude/0lhi/free
 
 Mises à jour du 30 novembre 2026
 - Musique. Epidemic Sound en priorité (DownloadRecording, ouvrir assetUrl dans Chrome, le fichier arrive dans Téléchargements, puis device_stage_files). mixer2.py contient une liste ALLOWED qui bloque tout autre fichier, ajoute-y les nouveaux morceaux Epidemic. Interdit à vie, 3 am West End et tout son électronique en arpèges aigus. Mixage mix(..., under=22, gap=15), mux final loudnorm I=-16 TP=-2.
-- Voix. Si ElevenLabs n'a plus de crédits, Anaïs via Speko audio_synthesize (voice 5OnMHwgTFgvPVwE8jP6B, constraints allowedProviders tts elevenlabs:eleven_multilingual_v2). Le fichier wav arrive dans /tmp/claude-tool-results, convertir en el/sN.mp3 avec ffmpeg -nostdin. Puis split_breaks.py (jamais timing2.py).
+- Voix. Uniquement ElevenLabs (Anaïs). Speko n'est plus utilisé. Puis split_breaks.py (jamais timing2.py).
 - Photos de personnalités. Dans plan.py ajoute 'person':'nom' au spec de la scène et crée hf/<projet>/assets/img/p_nom.png (carte blanche 456 px avec nom et « Photos DR » ou crédit Commons). build.py affiche la carte à droite (left 1374px, top 190px). Vérifier sur la planche qu'elle ne couvre aucun texte. Exemple complet dans plan_exemple_promesses.py.
 
 ## Qualité 4K (depuis le 3 déc. 2026)
