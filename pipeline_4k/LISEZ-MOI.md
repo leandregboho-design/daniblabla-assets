@@ -17,6 +17,9 @@ Une seule vidéo 4K par passage, pour ne pas épuiser le quota Claude (7 tâches
 
 ## 0 ter. VOIX, consigne de Léandre du 6 décembre 2026 à 20 h 35 (remplace Anaïs partout, y compris dans les prompts des tâches)
 Toutes les vidéos Dani blabla (TikTok, Facebook, Shorts et vidéos longues YouTube) sont faites avec SA voix clonée, « ZEZE IVOIRE », voice_id P0XeoB533vdg6AS4NxfN, model eleven_v4, generations_count 1, ton NATUREL et HUMAIN, comme l'exemple validé par Léandre le 6 décembre à 20 h 45 (registre/voix_reference_leandre.mp3), balises légères ([natural], [warm], [curious], [surprised] avec parcimonie), pas de ton surjoué. Partout où un prompt ou ce guide dit Anaïs ou 5OnMHwgTFgvPVwE8jP6B, utiliser P0XeoB533vdg6AS4NxfN. Même coût, environ 1 crédit par caractère, mêmes quotas du registre. Cliffhanger Planet (en anglais) garde son casting anglais.
+STYLE DE VOIX CHOISI PAR LÉANDRE (6 décembre 2026, 20 h 47, il a écouté et préféré cette prise). Chaque réplique commence par cette balise exacte, À LA PLACE de [excited] et des autres balises d'énergie :
+[natural human delivery, his own natural Ivorian accent, professional, warm and respectful, smooth and fluid flow, varied intonation, no audible breathing, no long pauses, not reading a script]
+Ton de conversation naturel, tutoiement, phrases courtes, comme « Bonjour à tous. Aujourd'hui, on regarde un sujet dont tout le monde parle en ce moment. Reste avec moi, je t'explique tout, simplement. » Prise de référence, flow ElevenLabs vWRT28pK5OStfuPeTKNX, node Cj98oNgO0XRxRWG5tYtL.
 
 ## 1. Voix (Anaïs, énergique)
 - Connecteur ElevenLabs, outil creative_generate_speech, model_id eleven_v4, voice_id 5OnMHwgTFgvPVwE8jP6B, generations_count 1.
