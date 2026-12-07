@@ -33,3 +33,20 @@ Toute vidéo (Dani blabla et Cliffhanger Planet) passe par studio_pro avant publ
 - Rien n'est publié sans l'accord explicite de Serge. Registre des abonnements tenu à jour à chaque session.
 
 - Ancienne consigne pour la voix clonée ZEZE IVOIRE (plus utilisée par défaut depuis le retour à Anaïs le 6 déc. 2026 au soir, eleven_v4), à mettre au début de chaque groupe : [natural human delivery, his own natural Ivorian accent, professional, warm and respectful, smooth and fluid flow, varied intonation, no audible breathing, no long pauses, not reading a script]. Textes écrits comme on parle, tutoiement, sans expressions ivoiriennes forcées.
+
+## Programme « Media Visual Intelligence » (consigne de Léandre du 6 déc. 2026, pour TOUS les projets vidéo)
+
+À appliquer automatiquement, sans qu'il ait à le rappeler.
+1. Lire tout le script avant le montage et lister personnalités, pays, villes, événements, organisations, entreprises, dates, lieux, objets et infrastructures.
+2. Chercher les vrais médias qui correspondent exactement à la narration (personnalité réelle à la bonne époque, vraies archives, vraies images de l'actualité). Ordre des sources : Reuters Connect, AFP, AP Archive, INA, ECPAD, Getty (payants, donner lien et prix, ne rien acheter), puis Wikimedia Commons, Pexels, Pixabay, Unsplash, Internet Archive, Europeana, chaînes officielles. Recherches en français et en anglais, comparer plusieurs résultats.
+3. Tableau obligatoire avant montage, Temps, Narration, Média, Source, Lien, Licence, Statut. Ne jamais inventer de lien.
+4. Dossier projet 01_SCRIPT, 02_RESEARCH, 03_PERSONALITIES, 04_ARCHIVES, 05_CURRENT_NEWS, 06_PHOTOGRAPHS, 07_STOCK_FOOTAGE, 08_AI_GENERATED, 09_VOICE, 10_MUSIC, 11_EDITING, 12_FINAL_EXPORT, 13_LICENSES_AND_SOURCES, noms de fichiers explicites.
+5. Droits, A licence OK, B licence à obtenir, C droits inconnus. B et C jamais dans la version publiée.
+6. L'IA reste complémentaire (cartes, animations, concepts), jamais une fausse archive ni une fausse personnalité.
+7. Contrôle qualité final, chaque image correspond à la phrase entendue, rien de trompeur, sources identifiées.
+8. Aucun achat, abonnement ou publication sans l'accord de Léandre.
+Exemple appliqué, projet « Fin de la 2G » (6 déc. 2026).
+
+## Choix des sujets avec vidIQ (consigne de Léandre du 6 déc. 2026, 22 h 08)
+
+Travailler en permanence avec vidIQ pour choisir les sujets (analyse de la chaîne, des commentaires, des vidéos regardées et de l'actualité). Les sujets qui sortent en pic sont acceptés directement, sans attendre son avis, et ce qui est urgent se fait tout de suite. La publication reste soumise à son accord. Prévenir avant de dépenser des crédits vidIQ.
