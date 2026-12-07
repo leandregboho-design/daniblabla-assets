@@ -343,6 +343,7 @@ def voiced(path):
             if i - st >= 3: segs.append([st * 0.02, i * 0.02])
             st = None
     if st is not None: segs.append([st * 0.02, len(on) * 0.02])
+    if not segs: segs = [[0.15, max(0.5, len(x) / sr - 0.35)]]  # piste muette (Short sans voix) : sous-titres repartis sur la scene
     merged = []
     for s_ in segs:
         if merged and s_[0] - merged[-1][1] < 0.12: merged[-1][1] = s_[1]
@@ -588,7 +589,7 @@ def mix(spec, starts, total, out):
     vmix = ''.join(f'[a{v}]' for v in voices)
     others = ''.join(f'[a{k}]' for k in range(n) if k not in voices)
     music = n; ins.extend(['-stream_loop', '-1', '-i', spec['music']])
-    vg = -16 - lufs([sc['voice'] for sc in spec['scenes']]); mg = -36 - lufs([spec['music']])
+    vg = -16 - lufs([sc['voice'] for sc in spec['scenes']]); mg = float(os.environ.get('PRO_MLUFS', '-36')) - lufs([spec['music']])  # PRO_MLUFS=-17 pour un Short sans voix
     g = ';'.join(flt)
     g += f';{vmix}amix=inputs={len(voices)}:normalize=0,volume={vg:.2f}dB,apad=whole_dur={total:.2f}[vo];[vo]asplit=2[vo1][vo2]'
     g += f';[{music}:a]aformat=sample_rates=44100:channel_layouts=stereo,volume={mg:.2f}dB,atrim=0:{total:.2f},afade=t=out:st={total - 1.5:.2f}:d=1.5[mu]'
