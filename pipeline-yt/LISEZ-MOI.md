@@ -50,3 +50,10 @@ Exemple appliqué, projet « Fin de la 2G » (6 déc. 2026).
 ## Choix des sujets avec vidIQ (consigne de Léandre du 6 déc. 2026, 22 h 08)
 
 Travailler en permanence avec vidIQ pour choisir les sujets (analyse de la chaîne, des commentaires, des vidéos regardées et de l'actualité). Les sujets qui sortent en pic sont acceptés directement, sans attendre son avis, et ce qui est urgent se fait tout de suite. La publication reste soumise à son accord. Prévenir avant de dépenser des crédits vidIQ.
+
+## Cartes hyper réalistes et dynamiques (consigne de Léandre du 7 déc. 2026)
+- Dès qu'une vidéo présente une carte (pays, région, ville, trajet, comparaison entre pays), elle doit être hyper réaliste et très dynamique, et donner envie de regarder.
+- Outils à utiliser quand c'est utile : HyperFrames (HeyGen) pour animer la carte (zoom progressif, tracés qui se dessinent, pays qui s'allument, étiquettes qui arrivent en douceur), et Canva pour un fond de carte réaliste ou une mise en page soignée.
+- Pas de carte plate et figée. Relief, ombres, lumière, mouvement de caméra, couleurs franches pour la zone dont on parle.
+- Les règles habituelles restent valables, aucun texte qui se chevauche, pas de deux-points dans les textes à l'écran, vérification des images clés avant publication.
+- Consigne valable pour toutes les conversations vidéo, sauf celle des bandes dessinées (Cliffhanger Planet).
