@@ -1,1 +1,3 @@
 models/isnet-anime.onnx
+models/kokoro-v1.0.onnx
+models/voices-v1.0.bin

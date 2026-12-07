@@ -65,3 +65,6 @@ RÈGLE DU NAVIGATEUR FACEBOOK (consigne de Léandre du 7 décembre 2026). Le nav
    JSON : voix = ["fichier.mp3", debut, gain, "Daniel"] ; scene = {"type":"image","src":...,"dur":4,"cast":["Chad","Tyler"]}
    (noms des personnages visibles de gauche a droite). Casting complet : cliffhanger/cast_ootr.json
    Vitesse : environ 11 s de calcul par seconde de video en 4K.
+
+10. VOIX GRATUITES (voices.py, Kokoro open source) - chaque personnage a sa voix gratuite (kokoro_voice dans
+    cast_ootr.json). A utiliser quand ElevenLabs n'a plus de caracteres. python voices.py lignes.json dossier
