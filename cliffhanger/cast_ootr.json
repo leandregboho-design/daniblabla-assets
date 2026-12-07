@@ -1,0 +1,19 @@
+{
+  "_info": "Casting Only One In The Room. Chaque personnage garde TOUJOURS la meme voix ElevenLabs (eleven_v4, balises d'emotion) et le meme Element Kling (meme visage). Dans l'episode json, chaque voix = [fichier, debut, gain, \"Nom\"] et chaque scene a \"cast\": [noms visibles de gauche a droite].",
+  "characters": {
+    "Daniel":       {"role": "heros, nouveau Head of Engineering, narrateur a la premiere personne", "voice_id": "9xikPB50NPS24bcnfQc6", "kling_element": "328589493650778"},
+    "Chad":         {"role": "manager, sourire force, maladroit", "voice_id": "wsmWQZw0e2lG40JNeUVJ", "kling_element": "328586409319523"},
+    "Tyler":        {"role": "stagiaire, cheveux roux, sweat beige", "voice_id": "B6uUx2p7cRgxseOUyP6P", "kling_element": null},
+    "Receptionist": {"role": "accueil, lunettes", "voice_id": "Q9tvtUZSrZWvXOcpOOLK", "kling_element": null},
+    "HR":           {"role": "responsable RH, calme", "voice_id": "az2Mp58wQOuqO5SHlCwL", "kling_element": null},
+    "Maya":         {"role": "collegue noire, alliee de Daniel", "voice_id": "NySnOmeQIeaUH8egRnrQ", "kling_element": null},
+    "CEO":          {"role": "PDG, homme d'affaires accueillant", "voice_id": "oFEnQFOZV1kBxgyRqBQk", "kling_element": null},
+    "Dad":          {"role": "pere de Daniel (souvenirs), voix grave et posee", "voice_id": "NwBN5lRnglDs8TBVmser", "kling_element": null}
+  },
+  "style": {
+    "format": "Short vertical 9:16, plus de 60 s, dessin anime 2D a plat, bandeau POV en haut",
+    "hook": "phrase choc dans les 2 premieres secondes, conflit visible tout de suite",
+    "rythme": "un plan toutes les 2 a 4 s, la camera suit celui qui parle, gros plan sur les reactions",
+    "fin": "cliffhanger + PART X TOMORROW, question en commentaire epingle"
+  }
+}

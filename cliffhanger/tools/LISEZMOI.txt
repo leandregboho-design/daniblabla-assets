@@ -54,3 +54,14 @@ REGLES POUR ECONOMISER LES CREDITS
 8. upscale_video.py  Agrandit un clip Kling 720p en vraie 4K (Real-ESRGAN image par image).
 
 RÈGLE DU NAVIGATEUR FACEBOOK (consigne de Léandre du 7 décembre 2026). Le navigateur intégré est partagé avec Dani blabla. Avant d'ouvrir Facebook, lire C:\Users\PC\Desktop\AI_Video_Studio\NAVIGATEUR_FACEBOOK.txt (device_stage_files). S'il dit « OCCUPÉ par … » depuis moins de 45 minutes, attendre. Sinon écrire « OCCUPÉ par Cliffhanger depuis <heure> », basculer sur la page Cliffhanger Planet, vérifier l'avatar sur une capture, publier, puis réécrire « LIBRE depuis <heure> ». Avant de partir, laisser le profil sur Dani blabla.
+
+9. ANIMATION DES PERSONNAGES (v4, 7 dec. 2026) - gratuit
+   puppet.py + faces.py, utilises automatiquement par finish_v4.py en style "flat".
+   - repere les visages (yeux blancs a pupille noire du dessin a plat)
+   - la bouche de chaque personnage s'ouvre au rythme de SA voix, seulement quand il parle
+     (bouche dessinee sur un trait fermé, ou machoire qui s'etire si la bouche est deja ouverte)
+   - clignements des yeux, hochements et inclinaisons de tete, respiration
+   - la camera glisse et zoome vers celui qui parle
+   JSON : voix = ["fichier.mp3", debut, gain, "Daniel"] ; scene = {"type":"image","src":...,"dur":4,"cast":["Chad","Tyler"]}
+   (noms des personnages visibles de gauche a droite). Casting complet : cliffhanger/cast_ootr.json
+   Vitesse : environ 11 s de calcul par seconde de video en 4K.
