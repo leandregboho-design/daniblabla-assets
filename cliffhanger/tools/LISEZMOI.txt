@@ -52,3 +52,5 @@ REGLES POUR ECONOMISER LES CREDITS
    "fx": false, "dust": 0, "dof": 0.5, "shake": 0.
    Pour les voix ElevenLabs, mettre "voices": [["replique1.mp3", 0.0, 1.0], ...]
 8. upscale_video.py  Agrandit un clip Kling 720p en vraie 4K (Real-ESRGAN image par image).
+
+RÈGLE DU NAVIGATEUR FACEBOOK (consigne de Léandre du 7 décembre 2026). Le navigateur intégré est partagé avec Dani blabla. Avant d'ouvrir Facebook, lire C:\Users\PC\Desktop\AI_Video_Studio\NAVIGATEUR_FACEBOOK.txt (device_stage_files). S'il dit « OCCUPÉ par … » depuis moins de 45 minutes, attendre. Sinon écrire « OCCUPÉ par Cliffhanger depuis <heure> », basculer sur la page Cliffhanger Planet, vérifier l'avatar sur une capture, publier, puis réécrire « LIBRE depuis <heure> ». Avant de partir, laisser le profil sur Dani blabla.
