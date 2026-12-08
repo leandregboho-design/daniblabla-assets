@@ -68,3 +68,10 @@ Commentaires à valider par Léandre (non publiés)
 2. Afrika Imara, KlV0sG-ol-I (swahili) « Asante kwa kueleza Laniakea na "Zone of Avoidance" kwa Kiswahili rahisi hivi. Sikujua kwamba Milky Way yenyewe ndiyo inayotuzuia kuona kile kinachotuvuta kwa kasi ya zaidi ya kilomita 600 kwa sekunde! »
 3. Vusi Thembekwayo, HxdD6wUWlzE (anglais) « Breaking down how a bookstore pays mall rent, carries thousands of slow-moving titles and still competes with Takealot and Kindle is such an underrated topic. Would love to see the same exercise for a pharmacy chain next. »
 4. Ninong Ry, PqHTJSL1yQk (tagalog) « Grabe ang tiwala sa ilong at kamay, Ninong! Hulaan ang sangkap nang walang tingin at walang tikim sa Balintawak market, tapos P100 kada tamang hula, sobrang saya panoorin. Sana may episode 6 agad! »
+
+## 8 déc. 2026, passage CM du soir (21 h 13)
+- Réponses publiées, TikTok solamaaboubacar (Kenya) et joliemignon26 (déguerpis), YouTube christianfrison6381 (retraites), Facebook Baudouin de Crombrugghe (Promesses contre réalité)
+- Commentaires réseau YouTube (@DaniBlablaTV), RFI PDCI fuite document, FRANCE 24 voitures chinoises en CI, RFI Gambie présidentielle
+- Post Communauté YouTube publié, sondage sur le Short « 156 000 expulsions prononcées »
+- Aucun abonnement ce soir. ALERTE, TikTok affiche 323 comptes suivis (4 le 30 nov.) et 15 abonnements YouTube ont été faits ce soir, au-delà de la règle (5 par semaine sur TikTok, 5 par jour ailleurs). Ne plus suivre personne avant l'avis de Léandre
+- Story non faite, Metricool à la limite du compte (story de 16 h 05 en erreur) et CDN Epidemic bloqué depuis l'espace cloud
