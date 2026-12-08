@@ -41,3 +41,30 @@ Journal local RESEAU_CREATEURS.md toujours inaccessible (demande d'accès au dos
 - 19 h 22, TikTok, commentaire espagnol publié et vérifié sous « No salgo de la depre » (chanté sur une terrasse au coucher du soleil, 14 h, 2 commentaires avant nous) : « Cantar en una azotea con ese atardecer de fondo es trampa, así nadie sale de la depre 😮‍💨☔ ¿Qué ciudad es esa? ». J'aime posé (123 → 124). Pas de CAPTCHA à ce passage.
 - Message privé, aucun (pas de créateur à 3 échanges). Abonnement, aucun. Recherche vidIQ payante, 1 (tiktok_account_discovery musique Amérique latine, 10 crédits).
 - Total du jour (commentaires publiés chez d'autres créateurs selon ce journal et la liste), 9.
+
+## 2026-12-08, passage YouTube abonnements (soir, heure de Paris)
+Compte vérifié, Dani blabla (@DaniBlablaTV), 42 abonnés YouTube, 49 vidéos. 15 abonnements + 15 j'aime, aucun désabonnement, aucun commentaire publié. Total abonnements de la chaîne, 81.
+
+| chaîne | pays | langue | style | abonnés | vidéo aimée |
+|---|---|---|---|---|---|
+| Mark Wiens (@MarkWiens) | États-Unis / Thaïlande | anglais | cuisine voyage | 12,1 M | pDtoHrzeraY (donair Halifax) |
+| Linus Tech Tips (@LinusTechTips) | Canada | anglais | tech | 16,9 M | -4EfKOl0RTk |
+| NikkieTutorials (@nikkietutorials) | Pays-Bas | anglais | beauté | 15,4 M | yvN81rlFE7A |
+| The HU (@HunnuRock) | Mongolie | mongol | musique metal | 1,84 M | EzRlPt9Jfjw (UNESCO) |
+| Seifu ON EBS (@seifuonebs) | Éthiopie | amharique | talk-show people | 2,4 M | rorNBpysAwE (la plus récente, sur une accusation de harcèlement, a été évitée) |
+| Ninong Ry (@NinongRy) | Philippines | tagalog | cuisine | 2,81 M | PqHTJSL1yQk |
+| Quang Linh Vlogs (@quanglinhvlogs97) | Vietnam / Angola | vietnamien | vlog Afrique | 4,01 M | qpoM8xDBZw8 |
+| Windah Basudara (@WindahBasudara) | Indonésie | indonésien | gaming | 21,2 M | oFVX_CNqaEc |
+| Tifo Football (@Tifo) | Royaume-Uni | anglais | sport | 1,83 M | ih96j6JUfXk |
+| Bruce Melodie (@BruceMelodie) | Rwanda | kinyarwanda | musique | 1,1 M | GVZ5Y61dpSE |
+| Vusi Thembekwayo (@vthembekwayo) | Afrique du Sud | anglais | business | 1,28 M | HxdD6wUWlzE |
+| Scilabus (@scilabus) | Canada (Québec) | français | science | 605 k | RGmRbjOExH8 |
+| Cambodian Food Vlog (@CambodianFoodVlog) | Cambodge | khmer / anglais | cuisine de rue | 2,87 k | oLdtQBDjzzA |
+| Afrika Imara (@afrikaimara) | Afrique de l'Est | swahili | science et histoire | 6,37 k | KlV0sG-ol-I |
+| juanpi (@juanpi9113) | Pérou (Apurímac) | espagnol / quechua | voyage cuisine | 29 k | Xex7IVg9PC4 |
+
+Commentaires à valider par Léandre (non publiés)
+1. Mark Wiens, pDtoHrzeraY (anglais) « Spiced beef off the spit with a sweet garlicky milk sauce sounds like it should never work, and that is exactly why I want to try it now. Donair poutine and donair panzerotti in the same stop at Tony's is real commitment 😄 »
+2. Afrika Imara, KlV0sG-ol-I (swahili) « Asante kwa kueleza Laniakea na "Zone of Avoidance" kwa Kiswahili rahisi hivi. Sikujua kwamba Milky Way yenyewe ndiyo inayotuzuia kuona kile kinachotuvuta kwa kasi ya zaidi ya kilomita 600 kwa sekunde! »
+3. Vusi Thembekwayo, HxdD6wUWlzE (anglais) « Breaking down how a bookstore pays mall rent, carries thousands of slow-moving titles and still competes with Takealot and Kindle is such an underrated topic. Would love to see the same exercise for a pharmacy chain next. »
+4. Ninong Ry, PqHTJSL1yQk (tagalog) « Grabe ang tiwala sa ilong at kamay, Ninong! Hulaan ang sangkap nang walang tingin at walang tikim sa Balintawak market, tapos P100 kada tamang hula, sobrang saya panoorin. Sana may episode 6 agad! »
