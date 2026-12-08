@@ -57,3 +57,21 @@ Travailler en permanence avec vidIQ pour choisir les sujets (analyse de la chaî
 - Pas de carte plate et figée. Relief, ombres, lumière, mouvement de caméra, couleurs franches pour la zone dont on parle.
 - Les règles habituelles restent valables, aucun texte qui se chevauche, pas de deux-points dans les textes à l'écran, vérification des images clés avant publication.
 - Consigne valable pour toutes les conversations vidéo, sauf celle des bandes dessinées (Cliffhanger Planet).
+
+## Réseau de créateurs (consigne de Léandre du 8 déc. 2026)
+Objectif. Se faire remarquer par des créateurs de toutes tailles, surtout les grands (Côte d'Ivoire, Afrique, Amérique, tous les continents), devenir proches d'eux, obtenir des collaborations et faire grandir Dani blabla vers le million, puis bien au-delà. La chaîne doit aussi pouvoir parler de sujets, montrer des voyages et faire des directs.
+
+Méthode, chaque semaine
+1. Une liste de 30 créateurs cibles, en trois étages. 20 de taille proche (1 000 à 50 000 abonnés), qui répondent et collaborent vite. 8 moyens (50 000 à 500 000). 2 grands, qu'on suit sur la durée.
+2. Donner avant de demander. Regarder vraiment leurs vidéos, laisser un commentaire précis et utile dans la première heure après leur publication (une idée, un chiffre, une question), partager, citer leur travail dans nos vidéos avec leur nom.
+3. Être régulier. Les mêmes créateurs plusieurs fois par semaine, toujours sincère, jamais de copier-coller.
+4. Premier message privé seulement après plusieurs échanges publics. Court, personnel, un compliment précis, une proposition concrète gagnant-gagnant (Short en duo, réaction croisée, live à deux, sujet commun Côte d'Ivoire).
+5. Proposer des collaborations à valeur claire : live TikTok à deux, vidéo « deux regards » France et Côte d'Ivoire, invitation dans une vidéo, échange de mentions.
+6. Suivre chaque contact dans un tableau (nom, plateforme, taille, dernier échange, prochaine action).
+
+Règles fixes
+- Jamais de spam, jamais de commentaires automatiques en masse, jamais de faux comptes, de faux likes ou de faux abonnés. Les plateformes sanctionnent et la réputation compte plus que tout.
+- Aucune manipulation, aucun mensonge. On attire par la qualité, la générosité et la régularité.
+- Les messages privés rédigés par Claude sont montrés à Léandre par lots avant envoi. Il valide d'un mot.
+- WhatsApp reste hors du périmètre de Claude. Quand un créateur propose d'échanger les numéros, Léandre le fait lui-même.
+- Rien n'est payé sans son accord.
