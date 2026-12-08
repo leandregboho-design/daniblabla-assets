@@ -75,3 +75,10 @@ Règles fixes
 - Les messages privés rédigés par Claude sont montrés à Léandre par lots avant envoi. Il valide d'un mot.
 - WhatsApp reste hors du périmètre de Claude. Quand un créateur propose d'échanger les numéros, Léandre le fait lui-même.
 - Rien n'est payé sans son accord.
+
+## Réseau de créateurs (consigne de Léandre du 8 déc. 2026)
+- Objectif, se faire remarquer et devenir ami avec des créateurs de toutes tailles, surtout les grands (Côte d'Ivoire, Afrique, France, Amérique, tous les continents), pour des collaborations et pour faire grandir la chaîne.
+- Méthode, être utile avant de demander. Commentaires sincères et précis dans la première heure de leurs vidéos, partages et mentions, Shorts de réaction qui les citent avec leur vraie photo, puis message privé court avec une idée de collaboration concrète.
+- Échelle, chaque semaine 5 créateurs du même niveau (collabs rapides), 5 un cran au-dessus, 2 très gros comptes (visibilité).
+- Messages et commentaires, rédigés au nom de Léandre, honnêtes, jamais de faux compliments génériques ni de copier-coller. Il valide chaque lot en un mot avant l'envoi. WhatsApp reste à lui seul.
+- Jamais de spam, d'achat d'abonnés, de likes ou de vues, ni de follow/unfollow en masse (risque de blocage et de démonétisation).
