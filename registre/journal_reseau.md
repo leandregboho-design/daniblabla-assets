@@ -31,3 +31,13 @@ Journal local RESEAU_CREATEURS.md toujours inaccessible (aucun dossier du PC rel
 - Messages TikTok, rien de nouveau depuis le 7 déc. (dernières conversations déjà répondues).
 - Chiffres TikTok, 1 114 abonnés à 18 h 20. Veille 7 déc. (Studio), 4,9 K vues, 190 j'aime, 29 partages. 7 derniers jours, 43 K vues, 2,1 K j'aime, 125 partages, 947 abonnés nets.
 - Metricool, « account limit » atteint. Story Facebook de 16 h 05 en erreur. Vidéo TikTok demi-finale 8 déc. 20 h et finale 10 déc. 12 h en brouillon (draft true). Rien programmé à ce passage.
+
+## 2026-12-08, passage de 19 h 15 (heure de Paris)
+Journal local RESEAU_CREATEURS.md toujours inaccessible (demande d'accès au dossier AI_Video_Studio en attente sur le PC), noté ici. Facebook sauté (verrou NAVIGATEUR_FACEBOOK.txt illisible).
+- Abonnés TikTok à 19 h 16, 1 115 (contre 1 114 à 18 h 20). Nouvel abonné Solama Aboubacar.
+- Commentaire reçu, Solama Aboubacar « 👍 » sur le carrousel Kenya (accord santé 1,6 milliard annulé). 19 h 18, réponse publiée et vérifiée, « Merci Solama 🙏 Donc pour toi la juge a eu raison ? Ou tu aurais pris les 1,6 milliard pour soigner d'abord ? ».
+- Un commentaire de Dani blabla (affaire FBI, présumés innocents) a reçu 1 j'aime (+229 .51...) il y a environ 1 h.
+- Nouveau créateur, @compa.stevee (Compa.steve), Mexique (audience latino, pays à confirmer), espagnol, musique (corridos tumbados en version metalcore djent), 18 300 abonnés, actif (vidéo du 8 déc.), trouvé par vidIQ musique Amérique latine.
+- 19 h 22, TikTok, commentaire espagnol publié et vérifié sous « No salgo de la depre » (chanté sur une terrasse au coucher du soleil, 14 h, 2 commentaires avant nous) : « Cantar en una azotea con ese atardecer de fondo es trampa, así nadie sale de la depre 😮‍💨☔ ¿Qué ciudad es esa? ». J'aime posé (123 → 124). Pas de CAPTCHA à ce passage.
+- Message privé, aucun (pas de créateur à 3 échanges). Abonnement, aucun. Recherche vidIQ payante, 1 (tiktok_account_discovery musique Amérique latine, 10 crédits).
+- Total du jour (commentaires publiés chez d'autres créateurs selon ce journal et la liste), 9.
