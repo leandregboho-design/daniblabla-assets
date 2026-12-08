@@ -25,3 +25,9 @@ Journal local RESEAU_CREATEURS.md toujours inaccessible (aucun dossier du PC rel
 - Nouveau créateur ajouté, @gabridoell (GABRIdoEL), Brésil, portugais, humour POV, 3 937 abonnés, actif (vidéos du 5 au 7 déc.), trouvé par vidIQ humour Brésil.
 - 17 h 25, tentative de commentaire en portugais sur sa vidéo du 7 déc. (« Pov eu indo me fazer de difícil… »), NON publié. TikTok a affiché une vérification puzzle (CAPTCHA) en ouvrant le champ de commentaire. Fenêtre fermée sans la résoudre (interdit de la faire à la place de Léandre), aucune autre action TikTok à ce passage, pas de J'aime.
 - Message privé, aucun. Recherche vidIQ payante, 1 (tiktok_account_discovery humour Brésil, 10 crédits).
+
+## 2026-12-08, passage com de 18 h 15 (heure de Paris)
+- Aucune action réseau (arrêt pour la journée après le CAPTCHA de 17 h 25). Aucun commentaire, aucun abonnement.
+- Messages TikTok, rien de nouveau depuis le 7 déc. (dernières conversations déjà répondues).
+- Chiffres TikTok, 1 114 abonnés à 18 h 20. Veille 7 déc. (Studio), 4,9 K vues, 190 j'aime, 29 partages. 7 derniers jours, 43 K vues, 2,1 K j'aime, 125 partages, 947 abonnés nets.
+- Metricool, « account limit » atteint. Story Facebook de 16 h 05 en erreur. Vidéo TikTok demi-finale 8 déc. 20 h et finale 10 déc. 12 h en brouillon (draft true). Rien programmé à ce passage.
