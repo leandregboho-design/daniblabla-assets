@@ -75,3 +75,8 @@ Commentaires à valider par Léandre (non publiés)
 - Post Communauté YouTube publié, sondage sur le Short « 156 000 expulsions prononcées »
 - Aucun abonnement ce soir. ALERTE, TikTok affiche 323 comptes suivis (4 le 30 nov.) et 15 abonnements YouTube ont été faits ce soir, au-delà de la règle (5 par semaine sur TikTok, 5 par jour ailleurs). Ne plus suivre personne avant l'avis de Léandre
 - Story non faite, Metricool à la limite du compte (story de 16 h 05 en erreur) et CDN Epidemic bloqué depuis l'espace cloud
+
+## 2026-12-08, passage de 22 h 13 (heure de Paris, bilan du soir)
+- 22 h 20, @lu.buuu (Lu Bu), Brésil, portugais, gaming (Marvel Rivals), TikTok, commentaire « Achou fácil… o Black Panther do outro lado discorda 😂 Esse corte vermelho limpou a sala inteira! » + j'aime, publié et vérifié, pas de CAPTCHA.
+- Commentaires reçus sur nos vidéos, rien de nouveau. Commentaire FBI de Dani blabla, 1 j'aime. Abonnés TikTok 1 125 à 22 h 17 (1 103 à 14 h 35). Journal principal RESEAU_CREATEURS.md mis à jour sur le PC.
+- Recherche vidIQ payante, 1 (tiktok_account_discovery gaming Brésil, 10 crédits) + compteur de compte (5 crédits). Bilan envoyé à Léandre.
