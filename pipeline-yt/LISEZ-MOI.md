@@ -82,3 +82,4 @@ Règles fixes
 - Échelle, chaque semaine 5 créateurs du même niveau (collabs rapides), 5 un cran au-dessus, 2 très gros comptes (visibilité).
 - Messages et commentaires, rédigés au nom de Léandre, honnêtes, jamais de faux compliments génériques ni de copier-coller. Il valide chaque lot en un mot avant l'envoi. WhatsApp reste à lui seul.
 - Jamais de spam, d'achat d'abonnés, de likes ou de vues, ni de follow/unfollow en masse (risque de blocage et de démonétisation).
+- Langues, chaque créateur est contacté dans sa propre langue, y compris les langues rares (consigne du 8 déc. 2026). Pour une langue rare, un court mot en français ou en anglais suit le texte pour éviter tout contresens.
