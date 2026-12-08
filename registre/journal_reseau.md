@@ -17,3 +17,11 @@ Journal local RESEAU_CREATEURS.md inaccessible à ce passage (accès au dossier 
 - 15 h 35, @lifemag.ci, Côte d'Ivoire, français, musique et people, TikTok, commentaire « Quand même ceux qui sont debout au fond du studio chantent « Debaou » par cœur, le son est déjà validé 🔥🎶 » + j'aime, publié et vérifié, 0 j'aime à la publication.
 - Commentaires reçus sur nos 2 dernières vidéos, aucun (0 commentaire). Messagerie TikTok (Business Suite) ne s'est pas chargée.
 - Message privé, aucun (pas de créateur à 3 échanges). Recherche vidIQ, 1 (tiktok_account_discovery football Afrique de l'Est). Abonnés TikTok à 15 h 30, 1 105.
+
+## 2026-12-08, passage de 17 h 15 (heure de Paris)
+Journal local RESEAU_CREATEURS.md toujours inaccessible (aucun dossier du PC relié à la tâche), noté ici. Facebook sauté (verrou NAVIGATEUR_FACEBOOK.txt illisible).
+- Commentaires reçus sur nos vidéos, rien de nouveau depuis le passage de 14 h 25 (dernière photo PPA-CI à 0 commentaire). Réponse de Silas (Juriste pas avocat) « Merci Je fais une vidéo bientôt » il y a environ 4 h, déjà vue.
+- Abonnés TikTok à 17 h 20, 1 112 (contre 1 105 à 15 h 30). Nouveaux abonnés vus dans les notifications, Couronne lago, la chouchoute de sa mère, NOUHO CHERIF, chic Dame, Nadege zomadre, Amerd cf, userbaldelamerveille, Samuel Bolou, maximendo323.
+- Nouveau créateur ajouté, @gabridoell (GABRIdoEL), Brésil, portugais, humour POV, 3 937 abonnés, actif (vidéos du 5 au 7 déc.), trouvé par vidIQ humour Brésil.
+- 17 h 25, tentative de commentaire en portugais sur sa vidéo du 7 déc. (« Pov eu indo me fazer de difícil… »), NON publié. TikTok a affiché une vérification puzzle (CAPTCHA) en ouvrant le champ de commentaire. Fenêtre fermée sans la résoudre (interdit de la faire à la place de Léandre), aucune autre action TikTok à ce passage, pas de J'aime.
+- Message privé, aucun. Recherche vidIQ payante, 1 (tiktok_account_discovery humour Brésil, 10 crédits).
