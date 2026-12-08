@@ -93,3 +93,14 @@ Avant tout montage, appliquer pipeline_4k/PROGRAMME_RECHERCHE_VISUELLE.md. Chaqu
 - Fichier de moins de 95 Mo, poussé dans ce dépôt, lien raw avec le sha (code 206), vidiq_video_upload, puis draft et publish vidIQ (TikTok, Facebook Pages, YouTube), puis git rm et push.
 - TikTok, privacyLevel PUBLIC_TO_EVERYONE, allowComment true, isAiGenerated true, musicUsageConfirmed true (accepté par Serge le 30 novembre 2026).
 - Jamais de mention d'IA dans les textes. L'étiquette IA de la plateforme reste activée.
+
+## 0 septies. RÉSEAU DE CRÉATEURS, consigne de Léandre du 8 décembre 2026 à 13 h 17
+
+Objectif, se faire remarquer et devenir ami avec des créateurs de toutes tailles et de tous pays pour faire grandir Dani blabla (Facebook, TikTok, YouTube), avec un cap très ambitieux (millions d'abonnés) sans promesse de délai.
+
+1. CIBLES. Liste tenue dans C:\Users\PC\Desktop\AI_Video_Studio\RESEAU_CREATEURS.md. 70 % de créateurs de taille proche (1 000 à 50 000 abonnés, ce sont eux qui répondent et collaborent), 20 % de moyens (50 000 à 500 000), 10 % de grands (exemples cités par la presse, Rash Makosso sur TikTok, Nader Fakhry pour le voyage en Côte d'Ivoire). Côte d'Ivoire et Afrique francophone d'abord, puis France, diaspora, puis les autres continents.
+2. ROUTINE CHAQUE JOUR (tâche du soir). 10 commentaires de valeur sur des vidéos récentes des cibles (dans la première heure si possible, un chiffre, un avis ou une question, jamais « abonne-toi à moi », jamais de copier-coller), 15 mentions J'aime, 1 partage avec crédit du créateur, 1 duo ou réaction TikTok en citant le créateur.
+3. PSYCHOLOGIE HONNÊTE. Donner d'abord (partager, citer, mettre en avant leur travail), revenir souvent pour que le nom devienne familier, compliment précis sur un détail réel, petite demande avant la grande (un avis, puis une question à deux voix, puis un live ou une vidéo commune). Jamais de mensonge, de faux compte, d'achat d'abonnés, de spam ni de manipulation.
+4. MESSAGES PRIVÉS ET COMMENTAIRES. Claude rédige, Léandre valide d'un mot avant envoi (règle ferme). Exception TikTok, réponses simples aux commentaires sous les vidéos de Dani blabla.
+5. WHATSAPP. Claude n'écrit jamais sur WhatsApp. Donner un numéro relie la page à une vraie personne, c'est Léandre seul qui décide et qui le fait.
+6. SUIVI. Chaque créateur contacté est noté dans RESEAU_CREATEURS.md (date, ce qu'on a fait, réponse). Bilan le dimanche avec le bilan des vues.
