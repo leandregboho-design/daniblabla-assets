@@ -1,0 +1,36 @@
+html, body { width:1080px; height:1920px; }
+#root { width:1080px; height:1920px; }
+.bgvid { width:1080px; height:1920px; }
+.shade { background: linear-gradient(180deg, rgba(11,16,32,0.35) 0%, rgba(11,16,32,0.55) 60%, rgba(11,16,32,0.2) 100%); }
+#chip { left:60px; top:70px; }
+#ep { left:340px; top:80px; font-size:24px; }
+.chchip { display:none; }
+.zone { left:70px; top:250px; width:940px; height:920px; }
+.kicker { font-size:34px; }
+.sub { font-size:42px; max-width:920px; }
+.clab { font-size:46px; max-width:920px; }
+.item { width:920px; height:118px; margin-bottom:22px; }
+.item .it { font-size:44px; }
+.cmp { flex-direction:column; align-items:flex-start; margin-top:20px; }
+.card { width:920px; height:300px; }
+.vs { width:920px; padding:16px 0; }
+.brow .bl { width:330px; font-size:31px; }
+.brow .bt { width:400px; }
+.brow .bv { width:190px; font-size:40px; }
+.bubble { top:300px; left:70px !important; width:940px; min-height:260px; }
+.bubble.l::after { left:120px; }
+.bubble.r::after { right:120px; }
+.cap { top:1205px; }
+.cap.nar, .cap.dlg { left:70px; width:940px; }
+.cap.dlg { top:1150px; }
+.cap span { font-size:38px; }
+.vsub { font-size:46px; max-width:920px; }
+.elegs { top:640px; width:940px; display:grid; grid-template-columns:1fr 1fr; column-gap:20px; }
+.eleg { height:74px; margin-bottom:14px; }
+.emap { left:150px; top:120px; width:500px; height:504px; }
+.elab text { font-size:66px; }
+.brow .bv { width:200px; font-size:36px; }
+.brow .bt { width:380px; }
+.bubble { left:60px !important; top:420px; width:960px; padding:40px 44px 48px; }
+.cap.nar, .cap.dlg { left:60px; width:960px; top:1500px; }
+.zone { width:940px; }
