@@ -80,3 +80,8 @@ Commentaires à valider par Léandre (non publiés)
 - 22 h 20, @lu.buuu (Lu Bu), Brésil, portugais, gaming (Marvel Rivals), TikTok, commentaire « Achou fácil… o Black Panther do outro lado discorda 😂 Esse corte vermelho limpou a sala inteira! » + j'aime, publié et vérifié, pas de CAPTCHA.
 - Commentaires reçus sur nos vidéos, rien de nouveau. Commentaire FBI de Dani blabla, 1 j'aime. Abonnés TikTok 1 125 à 22 h 17 (1 103 à 14 h 35). Journal principal RESEAU_CREATEURS.md mis à jour sur le PC.
 - Recherche vidIQ payante, 1 (tiktok_account_discovery gaming Brésil, 10 crédits) + compteur de compte (5 crédits). Bilan envoyé à Léandre.
+
+## 2026-12-14, passage de 13 h 13 (heure de Paris)
+- 13 h 25, @total.hip.replace (Danemark, session à Accra), danois + « Ayekoo », musique, TikTok, commentaire + j'aime, publié et vérifié.
+- 13 h 30, @brendanicolehj (Suisse, hispanophone), espagnol, voyage, TikTok, commentaire + j'aime, publié et vérifié.
+- Commentaires reçus sur nos vidéos, rien de nouveau. Abonnés TikTok 1 253 à 13 h 16. Aucun message privé, aucun abonnement, Facebook non ouvert. 1 recherche vidIQ (sans résultat). Compteur du jour 8 commentaires, 0 message privé. Journal principal RESEAU_CREATEURS.md mis à jour sur le PC.
