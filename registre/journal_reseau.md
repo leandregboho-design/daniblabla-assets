@@ -95,3 +95,6 @@ Commentaires à valider par Léandre (non publiés)
 - 19 h 20, @dateunshoort (Date un Short, 126 k, vulgarisation hispanophone), espagnol, éducation, TikTok, commentaire « O sea, dentro de mí hay células con una racha de miles de millones de años sin morir… y yo me canso subiendo tres pisos 😂🧬 ¿La hidra no tiene lunes o qué? » + j'aime, publié et vérifié.
 - 19 h 25, @el.mega8 (Mega Deportes, République dominicaine), espagnol, baseball, TikTok, commentaire sur les Tigres del Licey, publié et vérifié, puis CAPTCHA TikTok fermé sans le résoudre, pas de j'aime, arrêt TikTok.
 - Mega Deportes a répondu 🔥🔥🔥 et aimé notre commentaire de 16 h 15. Abonnés TikTok 1 292 à 19 h 15. Aucun message privé, aucun abonnement, Facebook non ouvert. 1 recherche vidIQ (sans résultat utile). Compteur du jour 10 commentaires, 0 message privé. Journal principal RESEAU_CREATEURS.md mis à jour sur le PC.
+
+## 2026-12-16, passage YouTube abonnements de 20 h 21 (heure de Paris)
+- Arrêt dès l'étape 1. Le compte YouTube actif dans Chrome est « Only One In The Room » (@leandregboho), pas Dani blabla (@DaniBlablaTV). Aucun changement de compte, aucun abonnement, aucun j'aime, aucun commentaire. Léandre prévenu.
