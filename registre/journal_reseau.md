@@ -108,3 +108,6 @@ Commentaires à valider par Léandre (non publiés)
 - 22 h 18, réponse à Alexandra De Jesus Gonell (République dominicaine, espagnol, beauté, Facebook) après sa réponse « glitter glue », publiée et vérifiée.
 - 22 h 21, Más Datos Curiosos (Amérique latine, espagnol, éducation, Facebook), commentaire sur le reel Onoda + j'aime, publié et vérifié.
 - TikTok toujours déconnecté dans Chrome (1 418 abonnés publics). Facebook 47 followers. Aucun message privé, aucun abonnement, pas de recherche vidIQ. Compteur du jour 7 commentaires + 4 réponses, 0 message privé. Bilan envoyé à Léandre. Journal principal RESEAU_CREATEURS.md mis à jour sur le PC.
+
+## 2026-12-26, passage YouTube abonnements de 11 h 21 (heure de Paris)
+- Arrêt dès l'étape 1. Le compte YouTube actif dans Chrome est « Only One In The Room » (@leandregboho), pas Dani blabla (@DaniBlablaTV). Aucun changement de compte, aucun abonnement, aucun j'aime, aucun commentaire. Léandre prévenu.
