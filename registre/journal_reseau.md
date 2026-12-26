@@ -111,3 +111,6 @@ Commentaires à valider par Léandre (non publiés)
 
 ## 2026-12-26, passage YouTube abonnements de 11 h 21 (heure de Paris)
 - Arrêt dès l'étape 1. Le compte YouTube actif dans Chrome est « Only One In The Room » (@leandregboho), pas Dani blabla (@DaniBlablaTV). Aucun changement de compte, aucun abonnement, aucun j'aime, aucun commentaire. Léandre prévenu.
+
+## 2026-12-26, passage YouTube abonnements de 20 h 21 (heure de Paris)
+- Arrêt dès l'étape 1. Le compte YouTube actif dans Chrome est encore « Only One In The Room » (@leandregboho, leandregboho@gmail.com), pas Dani blabla (@DaniBlablaTV). Aucun changement de compte, aucun abonnement, aucun j'aime, aucun commentaire. Léandre prévenu (3e passage bloqué de suite, 16 déc., 26 déc. 11 h 21, 26 déc. 20 h 21).
